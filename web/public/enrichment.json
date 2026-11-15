@@ -5,17 +5,17 @@
   "_note": "Volume = latest weekly volume / 50-week median. Spring = weekly low below the 200WMA with a close back above it, within lookback.",
   "tickers": {
     "ABT": {
-      "vol_ratio": 1.14,
+      "vol_ratio": 0.97,
       "vol_confirms": false,
       "spring": {
         "happened": true,
         "weeks_ago": 0,
-        "depth_pct": -1.33
+        "depth_pct": -0.9
       }
     },
     "ACN": {
-      "vol_ratio": 1.26,
-      "vol_confirms": true,
+      "vol_ratio": 0.8,
+      "vol_confirms": false,
       "spring": {
         "happened": false,
         "weeks_ago": null,
@@ -23,53 +23,53 @@
       }
     },
     "ADSK": {
-      "vol_ratio": 1.61,
-      "vol_confirms": true,
+      "vol_ratio": 0.93,
+      "vol_confirms": false,
       "spring": {
         "happened": true,
-        "weeks_ago": 0,
+        "weeks_ago": 1,
         "depth_pct": -0.39
       }
     },
     "AES": {
-      "vol_ratio": 1.32,
-      "vol_confirms": true,
+      "vol_ratio": 0.64,
+      "vol_confirms": false,
       "spring": {
         "happened": true,
-        "weeks_ago": 4,
+        "weeks_ago": 5,
         "depth_pct": -0.36
       }
     },
     "AMCR": {
-      "vol_ratio": 1.79,
-      "vol_confirms": true,
+      "vol_ratio": 0.97,
+      "vol_confirms": false,
       "spring": {
         "happened": true,
-        "weeks_ago": 3,
+        "weeks_ago": 4,
         "depth_pct": -3.34
       }
     },
     "AMT": {
-      "vol_ratio": 1.26,
-      "vol_confirms": true,
+      "vol_ratio": 0.75,
+      "vol_confirms": false,
       "spring": {
         "happened": true,
-        "weeks_ago": 1,
+        "weeks_ago": 2,
         "depth_pct": -3.29
       }
     },
     "AON": {
-      "vol_ratio": 1.26,
-      "vol_confirms": true,
+      "vol_ratio": 0.63,
+      "vol_confirms": false,
       "spring": {
         "happened": true,
-        "weeks_ago": 0,
+        "weeks_ago": 1,
         "depth_pct": -2.53
       }
     },
     "AOS": {
-      "vol_ratio": 1.69,
-      "vol_confirms": true,
+      "vol_ratio": 1.03,
+      "vol_confirms": false,
       "spring": {
         "happened": false,
         "weeks_ago": null,
@@ -77,98 +77,125 @@
       }
     },
     "APO": {
-      "vol_ratio": 1.79,
-      "vol_confirms": true,
-      "spring": {
-        "happened": true,
-        "weeks_ago": 0,
-        "depth_pct": -1.11
-      }
-    },
-    "APP": {
-      "vol_ratio": 2.92,
-      "vol_confirms": true,
-      "spring": {
-        "happened": true,
-        "weeks_ago": 0,
-        "depth_pct": -8.34
-      }
-    },
-    "ARES": {
-      "vol_ratio": 1.22,
-      "vol_confirms": true,
-      "spring": {
-        "happened": true,
-        "weeks_ago": 1,
-        "depth_pct": -3.74
-      }
-    },
-    "AVY": {
-      "vol_ratio": 1.37,
-      "vol_confirms": true,
-      "spring": {
-        "happened": true,
-        "weeks_ago": 1,
-        "depth_pct": -0.7
-      }
-    },
-    "AZO": {
-      "vol_ratio": 0.88,
+      "vol_ratio": 0.98,
       "vol_confirms": false,
       "spring": {
         "happened": true,
         "weeks_ago": 1,
+        "depth_pct": -1.11
+      }
+    },
+    "ARES": {
+      "vol_ratio": 0.95,
+      "vol_confirms": false,
+      "spring": {
+        "happened": true,
+        "weeks_ago": 2,
+        "depth_pct": -3.74
+      }
+    },
+    "AVY": {
+      "vol_ratio": 0.88,
+      "vol_confirms": false,
+      "spring": {
+        "happened": true,
+        "weeks_ago": 2,
+        "depth_pct": -0.7
+      }
+    },
+    "AZO": {
+      "vol_ratio": 0.98,
+      "vol_confirms": false,
+      "spring": {
+        "happened": true,
+        "weeks_ago": 2,
         "depth_pct": -1.37
       }
     },
     "BG": {
-      "vol_ratio": 1.99,
-      "vol_confirms": true,
+      "vol_ratio": 1.0,
+      "vol_confirms": false,
       "spring": {
         "happened": true,
-        "weeks_ago": 0,
+        "weeks_ago": 1,
         "depth_pct": -2.02
       }
     },
     "BKNG": {
-      "vol_ratio": 1.85,
-      "vol_confirms": true,
+      "vol_ratio": 0.9,
+      "vol_confirms": false,
       "spring": {
         "happened": true,
-        "weeks_ago": 3,
+        "weeks_ago": 4,
         "depth_pct": -2.96
       }
     },
+    "BNB-USD": {
+      "vol_ratio": 0.9,
+      "vol_confirms": false,
+      "spring": {
+        "happened": false,
+        "weeks_ago": null,
+        "depth_pct": null
+      }
+    },
     "BR": {
-      "vol_ratio": 1.62,
-      "vol_confirms": true,
+      "vol_ratio": 1.14,
+      "vol_confirms": false,
       "spring": {
         "happened": true,
         "weeks_ago": 0,
-        "depth_pct": -5.55
+        "depth_pct": -0.36
+      }
+    },
+    "BTC-USD": {
+      "vol_ratio": 1.09,
+      "vol_confirms": false,
+      "spring": {
+        "happened": true,
+        "weeks_ago": 12,
+        "depth_pct": -2.49
       }
     },
     "BX": {
-      "vol_ratio": 1.6,
-      "vol_confirms": true,
+      "vol_ratio": 0.8,
+      "vol_confirms": false,
       "spring": {
         "happened": true,
-        "weeks_ago": 7,
+        "weeks_ago": 8,
         "depth_pct": -0.14
       }
     },
     "BXP": {
-      "vol_ratio": 1.35,
-      "vol_confirms": true,
+      "vol_ratio": 0.92,
+      "vol_confirms": false,
       "spring": {
         "happened": true,
-        "weeks_ago": 2,
+        "weeks_ago": 3,
         "depth_pct": -3.62
       }
     },
+    "CARR": {
+      "vol_ratio": 1.08,
+      "vol_confirms": false,
+      "spring": {
+        "happened": true,
+        "weeks_ago": 10,
+        "depth_pct": -3.2
+      }
+    },
     "CCI": {
-      "vol_ratio": 1.93,
-      "vol_confirms": true,
+      "vol_ratio": 1.14,
+      "vol_confirms": false,
+      "spring": {
+        "happened": true,
+        "weeks_ago": 0,
+        "depth_pct": -4.48
+      }
+    },
+    "CDW": {
+      "vol_ratio": 1.1,
+      "vol_confirms": false,
       "spring": {
         "happened": false,
         "weeks_ago": null,
@@ -176,62 +203,80 @@
       }
     },
     "CI": {
-      "vol_ratio": 1.73,
-      "vol_confirms": true,
+      "vol_ratio": 1.19,
+      "vol_confirms": false,
       "spring": {
         "happened": true,
-        "weeks_ago": 3,
+        "weeks_ago": 4,
         "depth_pct": -3.98
       }
     },
     "CPT": {
-      "vol_ratio": 1.32,
-      "vol_confirms": true,
-      "spring": {
-        "happened": true,
-        "weeks_ago": 1,
-        "depth_pct": -1.46
-      }
-    },
-    "CTSH": {
-      "vol_ratio": 1.15,
-      "vol_confirms": false,
-      "spring": {
-        "happened": true,
-        "weeks_ago": 2,
-        "depth_pct": -2.83
-      }
-    },
-    "DG": {
       "vol_ratio": 1.06,
       "vol_confirms": false,
       "spring": {
         "happened": true,
-        "weeks_ago": 3,
-        "depth_pct": -0.33
+        "weeks_ago": 2,
+        "depth_pct": -1.46
       }
     },
-    "DHR": {
-      "vol_ratio": 1.08,
+    "CRM": {
+      "vol_ratio": 0.59,
       "vol_confirms": false,
       "spring": {
         "happened": true,
-        "weeks_ago": 2,
-        "depth_pct": -0.32
+        "weeks_ago": 3,
+        "depth_pct": -0.87
       }
     },
-    "DVN": {
-      "vol_ratio": 1.63,
+    "CTSH": {
+      "vol_ratio": 0.6,
+      "vol_confirms": false,
+      "spring": {
+        "happened": true,
+        "weeks_ago": 3,
+        "depth_pct": -2.83
+      }
+    },
+    "DG": {
+      "vol_ratio": 0.74,
+      "vol_confirms": false,
+      "spring": {
+        "happened": true,
+        "weeks_ago": 4,
+        "depth_pct": -0.33
+      }
+    },
+    "DHI": {
+      "vol_ratio": 1.27,
       "vol_confirms": true,
       "spring": {
         "happened": true,
-        "weeks_ago": 0,
-        "depth_pct": -0.69
+        "weeks_ago": 3,
+        "depth_pct": -1.7
+      }
+    },
+    "DHR": {
+      "vol_ratio": 0.97,
+      "vol_confirms": false,
+      "spring": {
+        "happened": true,
+        "weeks_ago": 3,
+        "depth_pct": -0.32
+      }
+    },
+    "DXCM": {
+      "vol_ratio": 0.85,
+      "vol_confirms": false,
+      "spring": {
+        "happened": false,
+        "weeks_ago": null,
+        "depth_pct": null
       }
     },
     "EIX": {
-      "vol_ratio": 1.46,
-      "vol_confirms": true,
+      "vol_ratio": 0.85,
+      "vol_confirms": false,
       "spring": {
         "happened": false,
         "weeks_ago": null,
@@ -239,8 +284,8 @@
       }
     },
     "EL": {
-      "vol_ratio": 1.76,
-      "vol_confirms": true,
+      "vol_ratio": 0.99,
+      "vol_confirms": false,
       "spring": {
         "happened": false,
         "weeks_ago": null,
@@ -248,35 +293,35 @@
       }
     },
     "ELV": {
-      "vol_ratio": 1.41,
-      "vol_confirms": true,
+      "vol_ratio": 0.79,
+      "vol_confirms": false,
       "spring": {
         "happened": true,
-        "weeks_ago": 0,
+        "weeks_ago": 1,
         "depth_pct": -0.89
       }
     },
     "EXE": {
-      "vol_ratio": 1.15,
+      "vol_ratio": 0.84,
       "vol_confirms": false,
       "spring": {
         "happened": true,
-        "weeks_ago": 4,
-        "depth_pct": -4.4
+        "weeks_ago": 0,
+        "depth_pct": -3.84
       }
     },
     "FSLR": {
-      "vol_ratio": 2.93,
+      "vol_ratio": 1.87,
       "vol_confirms": true,
       "spring": {
         "happened": true,
-        "weeks_ago": 0,
+        "weeks_ago": 1,
         "depth_pct": -9.67
       }
     },
     "GDDY": {
-      "vol_ratio": 1.2,
-      "vol_confirms": true,
+      "vol_ratio": 0.67,
+      "vol_confirms": false,
       "spring": {
         "happened": false,
         "weeks_ago": null,
@@ -284,25 +329,25 @@
       }
     },
     "GPC": {
-      "vol_ratio": 0.87,
+      "vol_ratio": 0.62,
       "vol_confirms": false,
       "spring": {
         "happened": true,
-        "weeks_ago": 3,
+        "weeks_ago": 4,
         "depth_pct": -1.65
       }
     },
     "GPN": {
-      "vol_ratio": 1.74,
+      "vol_ratio": 1.63,
       "vol_confirms": true,
       "spring": {
         "happened": true,
-        "weeks_ago": 0,
+        "weeks_ago": 1,
         "depth_pct": -2.66
       }
     },
     "HAL": {
-      "vol_ratio": 1.0,
+      "vol_ratio": 0.91,
       "vol_confirms": false,
       "spring": {
         "happened": false,
@@ -311,43 +356,25 @@
       }
     },
     "HD": {
-      "vol_ratio": 1.62,
-      "vol_confirms": true,
-      "spring": {
-        "happened": true,
-        "weeks_ago": 0,
-        "depth_pct": -0.71
-      }
-    },
-    "HON": {
-      "vol_ratio": 0.96,
-      "vol_confirms": false,
-      "spring": {
-        "happened": true,
-        "weeks_ago": 7,
-        "depth_pct": -2.26
-      }
-    },
-    "HPQ": {
       "vol_ratio": 1.13,
       "vol_confirms": false,
       "spring": {
-        "happened": false,
-        "weeks_ago": null,
-        "depth_pct": null
+        "happened": true,
+        "weeks_ago": 1,
+        "depth_pct": -0.71
       }
     },
     "HSY": {
-      "vol_ratio": 1.64,
+      "vol_ratio": 1.37,
       "vol_confirms": true,
       "spring": {
         "happened": true,
-        "weeks_ago": 11,
+        "weeks_ago": 12,
         "depth_pct": -3.33
       }
     },
     "IFF": {
-      "vol_ratio": 2.37,
+      "vol_ratio": 1.69,
       "vol_confirms": true,
       "spring": {
         "happened": false,
@@ -356,222 +383,33 @@
       }
     },
     "INVH": {
-      "vol_ratio": 1.4,
-      "vol_confirms": true,
+      "vol_ratio": 0.97,
+      "vol_confirms": false,
       "spring": {
         "happened": true,
-        "weeks_ago": 11,
+        "weeks_ago": 12,
         "depth_pct": -0.01
       }
     },
-    "IP": {
-      "vol_ratio": 1.24,
-      "vol_confirms": true,
-      "spring": {
-        "happened": false,
-        "weeks_ago": null,
-        "depth_pct": null
-      }
-    },
     "IR": {
-      "vol_ratio": 1.4,
-      "vol_confirms": true,
+      "vol_ratio": 1.19,
+      "vol_confirms": false,
       "spring": {
         "happened": true,
-        "weeks_ago": 1,
+        "weeks_ago": 2,
         "depth_pct": -6.98
       }
     },
     "ISRG": {
-      "vol_ratio": 1.85,
-      "vol_confirms": true,
+      "vol_ratio": 1.0,
+      "vol_confirms": false,
       "spring": {
         "happened": true,
-        "weeks_ago": 2,
+        "weeks_ago": 3,
         "depth_pct": -5.51
       }
     },
-    "JKHY": {
-      "vol_ratio": 1.58,
-      "vol_confirms": true,
-      "spring": {
-        "happened": true,
-        "weeks_ago": 0,
-        "depth_pct": -0.96
-      }
-    },
-    "KKR": {
-      "vol_ratio": 1.41,
-      "vol_confirms": true,
-      "spring": {
-        "happened": true,
-        "weeks_ago": 7,
-        "depth_pct": -3.74
-      }
-    },
-    "KMB": {
-      "vol_ratio": 2.98,
-      "vol_confirms": true,
-      "spring": {
-        "happened": false,
-        "weeks_ago": null,
-        "depth_pct": null
-      }
-    },
-    "LDOS": {
-      "vol_ratio": 1.75,
-      "vol_confirms": true,
-      "spring": {
-        "happened": true,
-        "weeks_ago": 2,
-        "depth_pct": -7.22
-      }
-    },
-    "LOW": {
-      "vol_ratio": 1.69,
-      "vol_confirms": true,
-      "spring": {
-        "happened": true,
-        "weeks_ago": 0,
-        "depth_pct": -3.99
-      }
-    },
-    "LYB": {
-      "vol_ratio": 1.07,
-      "vol_confirms": false,
-      "spring": {
-        "happened": true,
-        "weeks_ago": 1,
-        "depth_pct": -5.14
-      }
-    },
-    "MAA": {
-      "vol_ratio": 1.65,
-      "vol_confirms": true,
-      "spring": {
-        "happened": true,
-        "weeks_ago": 12,
-        "depth_pct": -1.39
-      }
-    },
-    "MCD": {
-      "vol_ratio": 2.19,
-      "vol_confirms": true,
-      "spring": {
-        "happened": true,
-        "weeks_ago": 0,
-        "depth_pct": -5.7
-      }
-    },
-    "MCHP": {
-      "vol_ratio": 3.87,
-      "vol_confirms": true,
-      "spring": {
-        "happened": true,
-        "weeks_ago": 3,
-        "depth_pct": -2.66
-      }
-    },
-    "MDLZ": {
-      "vol_ratio": 1.3,
-      "vol_confirms": true,
-      "spring": {
-        "happened": true,
-        "weeks_ago": 1,
-        "depth_pct": -0.7
-      }
-    },
-    "MLM": {
-      "vol_ratio": 2.71,
-      "vol_confirms": true,
-      "spring": {
-        "happened": true,
-        "weeks_ago": 1,
-        "depth_pct": -4.3
-      }
-    },
-    "MRSH": {
-      "vol_ratio": 1.13,
-      "vol_confirms": false,
-      "spring": {
-        "happened": true,
-        "weeks_ago": 1,
-        "depth_pct": -0.21
-      }
-    },
-    "NCLH": {
-      "vol_ratio": 1.41,
-      "vol_confirms": true,
-      "spring": {
-        "happened": false,
-        "weeks_ago": null,
-        "depth_pct": null
-      }
-    },
-    "NOC": {
-      "vol_ratio": 1.71,
-      "vol_confirms": true,
-      "spring": {
-        "happened": true,
-        "weeks_ago": 3,
-        "depth_pct": -3.37
-      }
-    },
-    "NRG": {
-      "vol_ratio": 3.67,
-      "vol_confirms": true,
-      "spring": {
-        "happened": true,
-        "weeks_ago": 1,
-        "depth_pct": -3.19
-      }
-    },
-    "NWS": {
-      "vol_ratio": 1.86,
-      "vol_confirms": true,
-      "spring": {
-        "happened": false,
-        "weeks_ago": null,
-        "depth_pct": null
-      }
-    },
-    "NWSA": {
-      "vol_ratio": 2.2,
-      "vol_confirms": true,
-      "spring": {
-        "happened": false,
-        "weeks_ago": null,
-        "depth_pct": null
-      }
-    },
-    "ODFL": {
-      "vol_ratio": 1.39,
-      "vol_confirms": true,
-      "spring": {
-        "happened": true,
-        "weeks_ago": 2,
-        "depth_pct": -0.94
-      }
-    },
-    "ON": {
-      "vol_ratio": 1.89,
-      "vol_confirms": true,
-      "spring": {
-        "happened": true,
-        "weeks_ago": 1,
-        "depth_pct": -1.88
-      }
-    },
-    "OTIS": {
-      "vol_ratio": 1.78,
-      "vol_confirms": true,
-      "spring": {
-        "happened": false,
-        "weeks_ago": null,
-        "depth_pct": null
-      }
-    },
-    "OXY": {
+    "KHC": {
       "vol_ratio": 1.31,
       "vol_confirms": true,
       "spring": {
@@ -580,17 +418,17 @@
         "depth_pct": null
       }
     },
-    "PAYX": {
-      "vol_ratio": 1.13,
+    "KKR": {
+      "vol_ratio": 1.09,
       "vol_confirms": false,
       "spring": {
         "happened": true,
-        "weeks_ago": 0,
-        "depth_pct": -1.8
+        "weeks_ago": 8,
+        "depth_pct": -3.74
       }
     },
-    "PCAR": {
-      "vol_ratio": 1.92,
+    "KMB": {
+      "vol_ratio": 1.86,
       "vol_confirms": true,
       "spring": {
         "happened": false,
@@ -598,17 +436,161 @@
         "depth_pct": null
       }
     },
-    "PEG": {
-      "vol_ratio": 1.75,
+    "LDOS": {
+      "vol_ratio": 0.94,
+      "vol_confirms": false,
+      "spring": {
+        "happened": true,
+        "weeks_ago": 3,
+        "depth_pct": -7.22
+      }
+    },
+    "LOW": {
+      "vol_ratio": 1.29,
+      "vol_confirms": true,
+      "spring": {
+        "happened": true,
+        "weeks_ago": 1,
+        "depth_pct": -3.99
+      }
+    },
+    "LYB": {
+      "vol_ratio": 0.86,
+      "vol_confirms": false,
+      "spring": {
+        "happened": true,
+        "weeks_ago": 2,
+        "depth_pct": -5.14
+      }
+    },
+    "MAA": {
+      "vol_ratio": 1.09,
+      "vol_confirms": false,
+      "spring": {
+        "happened": false,
+        "weeks_ago": null,
+        "depth_pct": null
+      }
+    },
+    "MCD": {
+      "vol_ratio": 1.44,
+      "vol_confirms": true,
+      "spring": {
+        "happened": true,
+        "weeks_ago": 1,
+        "depth_pct": -5.7
+      }
+    },
+    "MDLZ": {
+      "vol_ratio": 0.87,
+      "vol_confirms": false,
+      "spring": {
+        "happened": true,
+        "weeks_ago": 2,
+        "depth_pct": -0.7
+      }
+    },
+    "MLM": {
+      "vol_ratio": 1.27,
       "vol_confirms": true,
       "spring": {
         "happened": true,
         "weeks_ago": 2,
+        "depth_pct": -4.3
+      }
+    },
+    "MRSH": {
+      "vol_ratio": 0.86,
+      "vol_confirms": false,
+      "spring": {
+        "happened": true,
+        "weeks_ago": 2,
+        "depth_pct": -0.21
+      }
+    },
+    "NCLH": {
+      "vol_ratio": 0.9,
+      "vol_confirms": false,
+      "spring": {
+        "happened": false,
+        "weeks_ago": null,
+        "depth_pct": null
+      }
+    },
+    "NRG": {
+      "vol_ratio": 1.48,
+      "vol_confirms": true,
+      "spring": {
+        "happened": true,
+        "weeks_ago": 0,
+        "depth_pct": -4.19
+      }
+    },
+    "NWS": {
+      "vol_ratio": 1.42,
+      "vol_confirms": true,
+      "spring": {
+        "happened": false,
+        "weeks_ago": null,
+        "depth_pct": null
+      }
+    },
+    "NWSA": {
+      "vol_ratio": 1.35,
+      "vol_confirms": true,
+      "spring": {
+        "happened": false,
+        "weeks_ago": null,
+        "depth_pct": null
+      }
+    },
+    "ODFL": {
+      "vol_ratio": 1.1,
+      "vol_confirms": false,
+      "spring": {
+        "happened": true,
+        "weeks_ago": 3,
+        "depth_pct": -0.94
+      }
+    },
+    "ON": {
+      "vol_ratio": 1.07,
+      "vol_confirms": false,
+      "spring": {
+        "happened": true,
+        "weeks_ago": 0,
+        "depth_pct": -9.87
+      }
+    },
+    "OTIS": {
+      "vol_ratio": 1.03,
+      "vol_confirms": false,
+      "spring": {
+        "happened": false,
+        "weeks_ago": null,
+        "depth_pct": null
+      }
+    },
+    "PAYX": {
+      "vol_ratio": 0.89,
+      "vol_confirms": false,
+      "spring": {
+        "happened": true,
+        "weeks_ago": 0,
+        "depth_pct": -0.4
+      }
+    },
+    "PEG": {
+      "vol_ratio": 1.04,
+      "vol_confirms": false,
+      "spring": {
+        "happened": true,
+        "weeks_ago": 3,
         "depth_pct": -0.25
       }
     },
     "PEP": {
-      "vol_ratio": 1.57,
+      "vol_ratio": 1.35,
       "vol_confirms": true,
       "spring": {
         "happened": false,
@@ -617,16 +599,16 @@
       }
     },
     "PPG": {
-      "vol_ratio": 1.58,
-      "vol_confirms": true,
+      "vol_ratio": 0.97,
+      "vol_confirms": false,
       "spring": {
         "happened": true,
-        "weeks_ago": 1,
+        "weeks_ago": 2,
         "depth_pct": -7.51
       }
     },
     "PYPL": {
-      "vol_ratio": 0.84,
+      "vol_ratio": 0.67,
       "vol_confirms": false,
       "spring": {
         "happened": false,
@@ -634,27 +616,18 @@
         "depth_pct": null
       }
     },
-    "RMD": {
-      "vol_ratio": 1.91,
-      "vol_confirms": true,
+    "ROP": {
+      "vol_ratio": 0.77,
+      "vol_confirms": false,
       "spring": {
         "happened": true,
-        "weeks_ago": 8,
-        "depth_pct": -0.04
-      }
-    },
-    "ROP": {
-      "vol_ratio": 1.59,
-      "vol_confirms": true,
-      "spring": {
-        "happened": false,
-        "weeks_ago": null,
-        "depth_pct": null
+        "weeks_ago": 0,
+        "depth_pct": -3.15
       }
     },
     "SBAC": {
-      "vol_ratio": 1.9,
-      "vol_confirms": true,
+      "vol_ratio": 0.99,
+      "vol_confirms": false,
       "spring": {
         "happened": false,
         "weeks_ago": null,
@@ -662,159 +635,15 @@
       }
     },
     "SNPS": {
-      "vol_ratio": 1.32,
-      "vol_confirms": true,
+      "vol_ratio": 1.0,
+      "vol_confirms": false,
       "spring": {
         "happened": true,
-        "weeks_ago": 5,
+        "weeks_ago": 6,
         "depth_pct": -15.22
       }
     },
     "SRE": {
-      "vol_ratio": 2.64,
-      "vol_confirms": true,
-      "spring": {
-        "happened": false,
-        "weeks_ago": null,
-        "depth_pct": null
-      }
-    },
-    "SW": {
-      "vol_ratio": 1.54,
-      "vol_confirms": true,
-      "spring": {
-        "happened": true,
-        "weeks_ago": 1,
-        "depth_pct": -2.61
-      }
-    },
-    "SWKS": {
-      "vol_ratio": 1.61,
-      "vol_confirms": true,
-      "spring": {
-        "happened": true,
-        "weeks_ago": 0,
-        "depth_pct": -10.45
-      }
-    },
-    "SYK": {
-      "vol_ratio": 2.19,
-      "vol_confirms": true,
-      "spring": {
-        "happened": true,
-        "weeks_ago": 10,
-        "depth_pct": -1.07
-      }
-    },
-    "SYY": {
-      "vol_ratio": 2.38,
-      "vol_confirms": true,
-      "spring": {
-        "happened": false,
-        "weeks_ago": null,
-        "depth_pct": null
-      }
-    },
-    "T": {
-      "vol_ratio": 1.28,
-      "vol_confirms": true,
-      "spring": {
-        "happened": false,
-        "weeks_ago": null,
-        "depth_pct": null
-      }
-    },
-    "TDG": {
-      "vol_ratio": 1.26,
-      "vol_confirms": true,
-      "spring": {
-        "happened": true,
-        "weeks_ago": 2,
-        "depth_pct": -0.47
-      }
-    },
-    "TECH": {
-      "vol_ratio": 1.46,
-      "vol_confirms": true,
-      "spring": {
-        "happened": false,
-        "weeks_ago": null,
-        "depth_pct": null
-      }
-    },
-    "TPL": {
-      "vol_ratio": 2.24,
-      "vol_confirms": true,
-      "spring": {
-        "happened": false,
-        "weeks_ago": null,
-        "depth_pct": null
-      }
-    },
-    "TRMB": {
-      "vol_ratio": 2.16,
-      "vol_confirms": true,
-      "spring": {
-        "happened": true,
-        "weeks_ago": 2,
-        "depth_pct": -4.48
-      }
-    },
-    "TXT": {
-      "vol_ratio": 1.6,
-      "vol_confirms": true,
-      "spring": {
-        "happened": true,
-        "weeks_ago": 1,
-        "depth_pct": -4.69
-      }
-    },
-    "TYL": {
-      "vol_ratio": 1.97,
-      "vol_confirms": true,
-      "spring": {
-        "happened": false,
-        "weeks_ago": null,
-        "depth_pct": null
-      }
-    },
-    "UBER": {
-      "vol_ratio": 1.68,
-      "vol_confirms": true,
-      "spring": {
-        "happened": true,
-        "weeks_ago": 0,
-        "depth_pct": -3.16
-      }
-    },
-    "UDR": {
-      "vol_ratio": 1.97,
-      "vol_confirms": true,
-      "spring": {
-        "happened": true,
-        "weeks_ago": 0,
-        "depth_pct": -2.68
-      }
-    },
-    "UNH": {
-      "vol_ratio": 1.21,
-      "vol_confirms": true,
-      "spring": {
-        "happened": false,
-        "weeks_ago": null,
-        "depth_pct": null
-      }
-    },
-    "UPS": {
-      "vol_ratio": 1.54,
-      "vol_confirms": true,
-      "spring": {
-        "happened": false,
-        "weeks_ago": null,
-        "depth_pct": null
-      }
-    },
-    "VICI": {
       "vol_ratio": 1.47,
       "vol_confirms": true,
       "spring": {
@@ -823,26 +652,53 @@
         "depth_pct": null
       }
     },
-    "VMRK": {
-      "vol_ratio": 2.52,
-      "vol_confirms": true,
-      "spring": {
-        "happened": true,
-        "weeks_ago": 4,
-        "depth_pct": -2.02
-      }
-    },
-    "XRP-USD": {
-      "vol_ratio": 0.86,
+    "SW": {
+      "vol_ratio": 0.8,
       "vol_confirms": false,
       "spring": {
         "happened": true,
         "weeks_ago": 2,
-        "depth_pct": -1.44
+        "depth_pct": -2.61
       }
     },
-    "ZBH": {
-      "vol_ratio": 2.05,
+    "SYK": {
+      "vol_ratio": 1.51,
+      "vol_confirms": true,
+      "spring": {
+        "happened": true,
+        "weeks_ago": 11,
+        "depth_pct": -1.07
+      }
+    },
+    "SYY": {
+      "vol_ratio": 1.04,
+      "vol_confirms": false,
+      "spring": {
+        "happened": false,
+        "weeks_ago": null,
+        "depth_pct": null
+      }
+    },
+    "TECH": {
+      "vol_ratio": 1.19,
+      "vol_confirms": false,
+      "spring": {
+        "happened": false,
+        "weeks_ago": null,
+        "depth_pct": null
+      }
+    },
+    "TMUS": {
+      "vol_ratio": 0.99,
+      "vol_confirms": false,
+      "spring": {
+        "happened": true,
+        "weeks_ago": 12,
+        "depth_pct": -2.04
+      }
+    },
+    "TPL": {
+      "vol_ratio": 1.3,
       "vol_confirms": true,
       "spring": {
         "happened": false,
@@ -850,8 +706,89 @@
         "depth_pct": null
       }
     },
-    "ZBRA": {
-      "vol_ratio": 1.95,
+    "TSN": {
+      "vol_ratio": 1.91,
+      "vol_confirms": true,
+      "spring": {
+        "happened": true,
+        "weeks_ago": 4,
+        "depth_pct": -1.31
+      }
+    },
+    "TXT": {
+      "vol_ratio": 1.43,
+      "vol_confirms": true,
+      "spring": {
+        "happened": true,
+        "weeks_ago": 2,
+        "depth_pct": -4.69
+      }
+    },
+    "TYL": {
+      "vol_ratio": 1.0,
+      "vol_confirms": false,
+      "spring": {
+        "happened": false,
+        "weeks_ago": null,
+        "depth_pct": null
+      }
+    },
+    "UBER": {
+      "vol_ratio": 0.99,
+      "vol_confirms": false,
+      "spring": {
+        "happened": true,
+        "weeks_ago": 1,
+        "depth_pct": -3.16
+      }
+    },
+    "UDR": {
+      "vol_ratio": 1.08,
+      "vol_confirms": false,
+      "spring": {
+        "happened": true,
+        "weeks_ago": 0,
+        "depth_pct": -0.19
+      }
+    },
+    "UNH": {
+      "vol_ratio": 0.77,
+      "vol_confirms": false,
+      "spring": {
+        "happened": false,
+        "weeks_ago": null,
+        "depth_pct": null
+      }
+    },
+    "UPS": {
+      "vol_ratio": 1.26,
+      "vol_confirms": true,
+      "spring": {
+        "happened": false,
+        "weeks_ago": null,
+        "depth_pct": null
+      }
+    },
+    "VICI": {
+      "vol_ratio": 1.12,
+      "vol_confirms": false,
+      "spring": {
+        "happened": false,
+        "weeks_ago": null,
+        "depth_pct": null
+      }
+    },
+    "VMRK": {
+      "vol_ratio": 2.35,
+      "vol_confirms": true,
+      "spring": {
+        "happened": true,
+        "weeks_ago": 5,
+        "depth_pct": -2.02
+      }
+    },
+    "ZBH": {
+      "vol_ratio": 1.21,
       "vol_confirms": true,
       "spring": {
         "happened": false,
