@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-06",
+  "generated": "2026-12-13",
   "z_min_weeks": 40,
   "depth_years": 10,
   "tranche_weights": [
@@ -9,9 +9,261 @@
   ],
   "_note": "F-score = Piotroski 9-check financial health from the two most recent common fiscal years. Valuation z = today's P/E / P/S / P/B vs this name's own ~4y weekly ratio history (split-adjusted, +90d filing lag; residual dividend-adjustment drift accepted). Ladder rungs = the 200WMA and the p50/p10 of this name's last-10y weekly close depths below it. Descriptive, not advice.",
   "tickers": {
+    "AZO": {
+      "f_score": 6,
+      "f_max": 7,
+      "checks": {
+        "roa": true,
+        "cfo": true,
+        "d_roa": false,
+        "accruals": true,
+        "d_lev": true,
+        "d_liq": true,
+        "shares": true,
+        "d_margin": null,
+        "d_turn": null
+      },
+      "valuation": {
+        "pe_z": -1.07,
+        "ps_z": null,
+        "pb_z": null,
+        "composite_z": -1.07,
+        "weeks": 158
+      },
+      "ladder": {
+        "rungs": [
+          {
+            "price": 3152.33,
+            "pct_vs_ma": 0.0,
+            "weight": 25
+          },
+          {
+            "price": 3020.95,
+            "pct_vs_ma": -4.2,
+            "weight": 35
+          },
+          {
+            "price": 2894.86,
+            "pct_vs_ma": -8.2,
+            "weight": 40
+          }
+        ],
+        "basis": "p50/p10"
+      }
+    },
+    "BR": {
+      "f_score": 6,
+      "f_max": 7,
+      "checks": {
+        "roa": true,
+        "cfo": true,
+        "d_roa": true,
+        "accruals": true,
+        "d_lev": false,
+        "d_liq": true,
+        "shares": true,
+        "d_margin": null,
+        "d_turn": null
+      },
+      "valuation": {
+        "pe_z": -1.66,
+        "ps_z": null,
+        "pb_z": -0.94,
+        "composite_z": -1.3,
+        "weeks": 167
+      },
+      "ladder": {
+        "rungs": [
+          {
+            "price": 189.55,
+            "pct_vs_ma": 0.0,
+            "weight": 25
+          },
+          {
+            "price": 168.74,
+            "pct_vs_ma": -11.0,
+            "weight": 35
+          },
+          {
+            "price": 148.22,
+            "pct_vs_ma": -21.8,
+            "weight": 40
+          }
+        ],
+        "basis": "p50/p10"
+      }
+    },
+    "EIX": {
+      "f_score": 6,
+      "f_max": 7,
+      "checks": {
+        "roa": true,
+        "cfo": true,
+        "d_roa": true,
+        "accruals": true,
+        "d_lev": true,
+        "d_liq": false,
+        "shares": true,
+        "d_margin": null,
+        "d_turn": null
+      },
+      "valuation": {
+        "pe_z": -1.55,
+        "ps_z": null,
+        "pb_z": -0.7,
+        "composite_z": -1.12,
+        "weeks": 193
+      },
+      "ladder": {
+        "rungs": [
+          {
+            "price": 60.7,
+            "pct_vs_ma": 0.0,
+            "weight": 25
+          },
+          {
+            "price": 57.0,
+            "pct_vs_ma": -6.1,
+            "weight": 35
+          },
+          {
+            "price": 52.16,
+            "pct_vs_ma": -14.1,
+            "weight": 40
+          }
+        ],
+        "basis": "p50/p10"
+      }
+    },
+    "TXT": {
+      "f_score": 6,
+      "f_max": 7,
+      "checks": {
+        "roa": true,
+        "cfo": true,
+        "d_roa": true,
+        "accruals": true,
+        "d_lev": false,
+        "d_liq": true,
+        "shares": true,
+        "d_margin": null,
+        "d_turn": null
+      },
+      "valuation": {
+        "pe_z": -1.28,
+        "ps_z": null,
+        "pb_z": -1.44,
+        "composite_z": -1.36,
+        "weeks": 193
+      },
+      "ladder": {
+        "rungs": [
+          {
+            "price": 81.39,
+            "pct_vs_ma": 0.0,
+            "weight": 25
+          },
+          {
+            "price": 78.12,
+            "pct_vs_ma": -4.0,
+            "weight": 35
+          },
+          {
+            "price": 63.19,
+            "pct_vs_ma": -22.4,
+            "weight": 40
+          }
+        ],
+        "basis": "p50/p10"
+      }
+    },
+    "SW": {
+      "f_score": 6,
+      "f_max": 7,
+      "checks": {
+        "roa": true,
+        "cfo": true,
+        "d_roa": true,
+        "accruals": true,
+        "d_lev": false,
+        "d_liq": true,
+        "shares": true,
+        "d_margin": null,
+        "d_turn": null
+      },
+      "valuation": {
+        "pe_z": -0.03,
+        "ps_z": null,
+        "pb_z": -1.17,
+        "composite_z": -0.6,
+        "weeks": 193
+      },
+      "ladder": {
+        "rungs": [
+          {
+            "price": 39.86,
+            "pct_vs_ma": 0.0,
+            "weight": 25
+          },
+          {
+            "price": 37.46,
+            "pct_vs_ma": -6.0,
+            "weight": 35
+          },
+          {
+            "price": 33.44,
+            "pct_vs_ma": -16.1,
+            "weight": 40
+          }
+        ],
+        "basis": "p50/p10"
+      }
+    },
+    "TROW": {
+      "f_score": 5,
+      "f_max": 7,
+      "checks": {
+        "roa": true,
+        "cfo": true,
+        "d_roa": false,
+        "accruals": false,
+        "d_lev": true,
+        "d_liq": true,
+        "shares": true,
+        "d_margin": null,
+        "d_turn": null
+      },
+      "valuation": {
+        "pe_z": -1.09,
+        "ps_z": null,
+        "pb_z": -1.36,
+        "composite_z": -1.23,
+        "weeks": 193
+      },
+      "ladder": {
+        "rungs": [
+          {
+            "price": 97.56,
+            "pct_vs_ma": 0.0,
+            "weight": 25
+          },
+          {
+            "price": 85.76,
+            "pct_vs_ma": -12.1,
+            "weight": 35
+          },
+          {
+            "price": 77.12,
+            "pct_vs_ma": -21.0,
+            "weight": 40
+          }
+        ],
+        "basis": "p50/p10"
+      }
+    },
     "EL": {
-      "f_score": 7,
-      "f_max": 9,
+      "f_score": 5,
+      "f_max": 7,
       "checks": {
         "roa": true,
         "cfo": true,
@@ -20,30 +272,30 @@
         "d_lev": true,
         "d_liq": false,
         "shares": false,
-        "d_margin": true,
-        "d_turn": true
+        "d_margin": null,
+        "d_turn": null
       },
       "valuation": {
-        "pe_z": 3.38,
-        "ps_z": 0.96,
-        "pb_z": 1.86,
-        "composite_z": 1.86,
-        "weeks": 166
+        "pe_z": 3.03,
+        "ps_z": null,
+        "pb_z": 1.61,
+        "composite_z": 2.32,
+        "weeks": 167
       },
       "ladder": {
         "rungs": [
           {
-            "price": 111.42,
+            "price": 110.8,
             "pct_vs_ma": 0.0,
             "weight": 25
           },
           {
-            "price": 76.88,
+            "price": 76.45,
             "pct_vs_ma": -31.0,
             "weight": 35
           },
           {
-            "price": 72.42,
+            "price": 72.02,
             "pct_vs_ma": -35.0,
             "weight": 40
           }
@@ -51,9 +303,9 @@
         "basis": "p50/p10"
       }
     },
-    "NRG": {
+    "ROP": {
       "f_score": 5,
-      "f_max": 9,
+      "f_max": 7,
       "checks": {
         "roa": true,
         "cfo": true,
@@ -62,73 +314,31 @@
         "d_lev": false,
         "d_liq": true,
         "shares": true,
-        "d_margin": false,
-        "d_turn": false
+        "d_margin": null,
+        "d_turn": null
       },
       "valuation": {
-        "pe_z": 0.24,
-        "ps_z": -0.2,
-        "pb_z": 0.66,
-        "composite_z": 0.24,
-        "weeks": 192
+        "pe_z": 0.34,
+        "ps_z": null,
+        "pb_z": -0.71,
+        "composite_z": -0.18,
+        "weeks": 193
       },
       "ladder": {
         "rungs": [
           {
-            "price": 95.12,
+            "price": 478.64,
             "pct_vs_ma": 0.0,
             "weight": 25
           },
           {
-            "price": 91.31,
-            "pct_vs_ma": -4.0,
+            "price": 391.91,
+            "pct_vs_ma": -18.1,
             "weight": 35
           },
           {
-            "price": 85.55,
-            "pct_vs_ma": -10.1,
-            "weight": 40
-          }
-        ],
-        "basis": "p50/p10"
-      }
-    },
-    "LDOS": {
-      "f_score": 7,
-      "f_max": 9,
-      "checks": {
-        "roa": true,
-        "cfo": true,
-        "d_roa": true,
-        "accruals": true,
-        "d_lev": false,
-        "d_liq": true,
-        "shares": true,
-        "d_margin": true,
-        "d_turn": false
-      },
-      "valuation": {
-        "pe_z": -0.72,
-        "ps_z": -0.46,
-        "pb_z": -0.51,
-        "composite_z": -0.51,
-        "weeks": 192
-      },
-      "ladder": {
-        "rungs": [
-          {
-            "price": 134.45,
-            "pct_vs_ma": 0.0,
-            "weight": 25
-          },
-          {
-            "price": 128.78,
-            "pct_vs_ma": -4.2,
-            "weight": 35
-          },
-          {
-            "price": 112.05,
-            "pct_vs_ma": -16.7,
+            "price": 331.55,
+            "pct_vs_ma": -30.7,
             "weight": 40
           }
         ],
@@ -136,8 +346,8 @@
       }
     },
     "UPS": {
-      "f_score": 6,
-      "f_max": 9,
+      "f_score": 5,
+      "f_max": 7,
       "checks": {
         "roa": true,
         "cfo": true,
@@ -146,30 +356,30 @@
         "d_lev": false,
         "d_liq": true,
         "shares": true,
-        "d_margin": true,
-        "d_turn": false
+        "d_margin": null,
+        "d_turn": null
       },
       "valuation": {
-        "pe_z": 2.16,
-        "ps_z": 0.85,
-        "pb_z": 1.31,
-        "composite_z": 1.31,
-        "weeks": 192
+        "pe_z": 1.52,
+        "ps_z": null,
+        "pb_z": 0.55,
+        "composite_z": 1.04,
+        "weeks": 193
       },
       "ladder": {
         "rungs": [
           {
-            "price": 112.86,
+            "price": 112.66,
             "pct_vs_ma": 0.0,
             "weight": 25
           },
           {
-            "price": 93.16,
-            "pct_vs_ma": -17.5,
+            "price": 93.04,
+            "pct_vs_ma": -17.4,
             "weight": 35
           },
           {
-            "price": 73.36,
+            "price": 73.23,
             "pct_vs_ma": -35.0,
             "weight": 40
           }
@@ -177,251 +387,125 @@
         "basis": "p50/p10"
       }
     },
-    "AKAM": {
-      "f_score": 5,
-      "f_max": 9,
+    "APO": {
+      "f_score": 3,
+      "f_max": 7,
       "checks": {
         "roa": true,
         "cfo": true,
         "d_roa": false,
         "accruals": true,
         "d_lev": false,
-        "d_liq": true,
-        "shares": true,
-        "d_margin": false,
-        "d_turn": false
+        "d_liq": false,
+        "shares": false,
+        "d_margin": null,
+        "d_turn": null
       },
       "valuation": {
-        "pe_z": 1.06,
-        "ps_z": -0.1,
-        "pb_z": 0.01,
-        "composite_z": 0.01,
-        "weeks": 192
+        "pe_z": 0.58,
+        "ps_z": null,
+        "pb_z": -1.39,
+        "composite_z": -0.4,
+        "weeks": 193
       },
       "ladder": {
         "rungs": [
           {
-            "price": 96.59,
+            "price": 114.03,
             "pct_vs_ma": 0.0,
             "weight": 25
           },
           {
-            "price": 85.98,
-            "pct_vs_ma": -11.0,
+            "price": 102.62,
+            "pct_vs_ma": -10.0,
             "weight": 35
           },
           {
-            "price": 74.79,
-            "pct_vs_ma": -22.6,
+            "price": 91.22,
+            "pct_vs_ma": -20.0,
+            "weight": 40
+          }
+        ],
+        "basis": "fallback"
+      }
+    },
+    "PAYX": {
+      "f_score": 5,
+      "f_max": 7,
+      "checks": {
+        "roa": true,
+        "cfo": true,
+        "d_roa": true,
+        "accruals": true,
+        "d_lev": false,
+        "d_liq": false,
+        "shares": true,
+        "d_margin": null,
+        "d_turn": null
+      },
+      "valuation": {
+        "pe_z": -0.98,
+        "ps_z": null,
+        "pb_z": -0.31,
+        "composite_z": -0.65,
+        "weeks": 171
+      },
+      "ladder": {
+        "rungs": [
+          {
+            "price": 113.81,
+            "pct_vs_ma": 0.0,
+            "weight": 25
+          },
+          {
+            "price": 100.17,
+            "pct_vs_ma": -12.0,
+            "weight": 35
+          },
+          {
+            "price": 89.22,
+            "pct_vs_ma": -21.6,
             "weight": 40
           }
         ],
         "basis": "p50/p10"
       }
     },
-    "AZO": {
+    "AON": {
       "f_score": 6,
-      "f_max": 9,
+      "f_max": 7,
       "checks": {
         "roa": true,
         "cfo": true,
-        "d_roa": false,
-        "accruals": true,
+        "d_roa": true,
+        "accruals": false,
         "d_lev": true,
         "d_liq": true,
         "shares": true,
-        "d_margin": false,
-        "d_turn": false
+        "d_margin": null,
+        "d_turn": null
       },
       "valuation": {
-        "pe_z": -1.14,
-        "ps_z": -1.85,
+        "pe_z": -1.72,
+        "ps_z": null,
         "pb_z": null,
-        "composite_z": -1.5,
-        "weeks": 157
+        "composite_z": -1.72,
+        "weeks": 193
       },
       "ladder": {
         "rungs": [
           {
-            "price": 3149.07,
+            "price": 330.97,
             "pct_vs_ma": 0.0,
             "weight": 25
           },
           {
-            "price": 3017.83,
-            "pct_vs_ma": -4.2,
+            "price": 317.73,
+            "pct_vs_ma": -4.0,
             "weight": 35
           },
           {
-            "price": 2891.87,
-            "pct_vs_ma": -8.2,
-            "weight": 40
-          }
-        ],
-        "basis": "p50/p10"
-      }
-    },
-    "GPN": {
-      "f_score": 5,
-      "f_max": 9,
-      "checks": {
-        "roa": true,
-        "cfo": true,
-        "d_roa": false,
-        "accruals": true,
-        "d_lev": false,
-        "d_liq": true,
-        "shares": true,
-        "d_margin": false,
-        "d_turn": false
-      },
-      "valuation": {
-        "pe_z": -0.62,
-        "ps_z": -0.23,
-        "pb_z": -0.41,
-        "composite_z": -0.41,
-        "weeks": 192
-      },
-      "ladder": {
-        "rungs": [
-          {
-            "price": 95.57,
-            "pct_vs_ma": 0.0,
-            "weight": 25
-          },
-          {
-            "price": 74.21,
-            "pct_vs_ma": -22.4,
-            "weight": 35
-          },
-          {
-            "price": 63.47,
-            "pct_vs_ma": -33.6,
-            "weight": 40
-          }
-        ],
-        "basis": "p50/p10"
-      }
-    },
-    "ISRG": {
-      "f_score": 5,
-      "f_max": 6,
-      "checks": {
-        "roa": null,
-        "cfo": true,
-        "d_roa": null,
-        "accruals": null,
-        "d_lev": true,
-        "d_liq": true,
-        "shares": true,
-        "d_margin": false,
-        "d_turn": true
-      },
-      "valuation": {
-        "pe_z": null,
-        "ps_z": -1.28,
-        "pb_z": -1.21,
-        "composite_z": -1.25,
-        "weeks": 192
-      },
-      "ladder": {
-        "rungs": [
-          {
-            "price": 427.38,
-            "pct_vs_ma": 0.0,
-            "weight": 25
-          },
-          {
-            "price": 396.41,
-            "pct_vs_ma": -7.2,
-            "weight": 35
-          },
-          {
-            "price": 353.1,
-            "pct_vs_ma": -17.4,
-            "weight": 40
-          }
-        ],
-        "basis": "p50/p10"
-      }
-    },
-    "HSY": {
-      "f_score": 5,
-      "f_max": 9,
-      "checks": {
-        "roa": true,
-        "cfo": true,
-        "d_roa": false,
-        "accruals": true,
-        "d_lev": false,
-        "d_liq": true,
-        "shares": true,
-        "d_margin": false,
-        "d_turn": false
-      },
-      "valuation": {
-        "pe_z": 1.96,
-        "ps_z": -0.5,
-        "pb_z": -0.6,
-        "composite_z": -0.5,
-        "weeks": 192
-      },
-      "ladder": {
-        "rungs": [
-          {
-            "price": 182.24,
-            "pct_vs_ma": 0.0,
-            "weight": 25
-          },
-          {
-            "price": 169.63,
-            "pct_vs_ma": -6.9,
-            "weight": 35
-          },
-          {
-            "price": 153.24,
-            "pct_vs_ma": -15.9,
-            "weight": 40
-          }
-        ],
-        "basis": "p50/p10"
-      }
-    },
-    "ADSK": {
-      "f_score": 7,
-      "f_max": 9,
-      "checks": {
-        "roa": true,
-        "cfo": true,
-        "d_roa": false,
-        "accruals": true,
-        "d_lev": false,
-        "d_liq": true,
-        "shares": true,
-        "d_margin": true,
-        "d_turn": true
-      },
-      "valuation": {
-        "pe_z": -1.22,
-        "ps_z": -1.49,
-        "pb_z": -1.29,
-        "composite_z": -1.29,
-        "weeks": 188
-      },
-      "ladder": {
-        "rungs": [
-          {
-            "price": 250.26,
-            "pct_vs_ma": 0.0,
-            "weight": 25
-          },
-          {
-            "price": 226.17,
-            "pct_vs_ma": -9.6,
-            "weight": 35
-          },
-          {
-            "price": 211.33,
+            "price": 279.4,
             "pct_vs_ma": -15.6,
             "weight": 40
           }
@@ -429,175 +513,49 @@
         "basis": "p50/p10"
       }
     },
-    "SYK": {
+    "SWKS": {
       "f_score": 5,
-      "f_max": 9,
+      "f_max": 7,
       "checks": {
         "roa": true,
         "cfo": true,
         "d_roa": false,
         "accruals": true,
         "d_lev": false,
-        "d_liq": false,
-        "shares": true,
-        "d_margin": true,
-        "d_turn": false
-      },
-      "valuation": {
-        "pe_z": -1.31,
-        "ps_z": -1.54,
-        "pb_z": -1.51,
-        "composite_z": -1.51,
-        "weeks": 192
-      },
-      "ladder": {
-        "rungs": [
-          {
-            "price": 328.44,
-            "pct_vs_ma": 0.0,
-            "weight": 25
-          },
-          {
-            "price": 310.57,
-            "pct_vs_ma": -5.4,
-            "weight": 35
-          },
-          {
-            "price": 278.54,
-            "pct_vs_ma": -15.2,
-            "weight": 40
-          }
-        ],
-        "basis": "p50/p10"
-      }
-    },
-    "ABT": {
-      "f_score": 6,
-      "f_max": 9,
-      "checks": {
-        "roa": true,
-        "cfo": true,
-        "d_roa": false,
-        "accruals": true,
-        "d_lev": true,
-        "d_liq": false,
-        "shares": true,
-        "d_margin": true,
-        "d_turn": false
-      },
-      "valuation": {
-        "pe_z": 0.4,
-        "ps_z": -0.65,
-        "pb_z": -1.47,
-        "composite_z": -0.65,
-        "weeks": 192
-      },
-      "ladder": {
-        "rungs": [
-          {
-            "price": 107.88,
-            "pct_vs_ma": 0.0,
-            "weight": 25
-          },
-          {
-            "price": 103.36,
-            "pct_vs_ma": -4.2,
-            "weight": 35
-          },
-          {
-            "price": 90.38,
-            "pct_vs_ma": -16.2,
-            "weight": 40
-          }
-        ],
-        "basis": "p50/p10"
-      }
-    },
-    "ODFL": {
-      "f_score": 6,
-      "f_max": 9,
-      "checks": {
-        "roa": true,
-        "cfo": true,
-        "d_roa": false,
-        "accruals": true,
-        "d_lev": true,
         "d_liq": true,
         "shares": true,
-        "d_margin": false,
-        "d_turn": false
+        "d_margin": null,
+        "d_turn": null
       },
       "valuation": {
-        "pe_z": -0.77,
-        "ps_z": -0.93,
-        "pb_z": -1.0,
-        "composite_z": -0.93,
-        "weeks": 192
+        "pe_z": 1.69,
+        "ps_z": null,
+        "pb_z": 0.09,
+        "composite_z": 0.89,
+        "weeks": 154
       },
       "ladder": {
         "rungs": [
           {
-            "price": 182.4,
+            "price": 81.01,
             "pct_vs_ma": 0.0,
             "weight": 25
           },
           {
-            "price": 169.38,
-            "pct_vs_ma": -7.1,
+            "price": 65.54,
+            "pct_vs_ma": -19.1,
             "weight": 35
           },
           {
-            "price": 148.2,
-            "pct_vs_ma": -18.7,
+            "price": 54.74,
+            "pct_vs_ma": -32.4,
             "weight": 40
           }
         ],
         "basis": "p50/p10"
       }
     },
-    "GPC": {
-      "f_score": 6,
-      "f_max": 9,
-      "checks": {
-        "roa": true,
-        "cfo": true,
-        "d_roa": false,
-        "accruals": true,
-        "d_lev": true,
-        "d_liq": false,
-        "shares": true,
-        "d_margin": true,
-        "d_turn": false
-      },
-      "valuation": {
-        "pe_z": 2.25,
-        "ps_z": -0.48,
-        "pb_z": -0.41,
-        "composite_z": -0.41,
-        "weeks": 192
-      },
-      "ladder": {
-        "rungs": [
-          {
-            "price": 126.02,
-            "pct_vs_ma": 0.0,
-            "weight": 25
-          },
-          {
-            "price": 114.29,
-            "pct_vs_ma": -9.3,
-            "weight": 35
-          },
-          {
-            "price": 99.49,
-            "pct_vs_ma": -21.0,
-            "weight": 40
-          }
-        ],
-        "basis": "p50/p10"
-      }
-    },
-    "BX": {
+    "CDW": {
       "f_score": 5,
       "f_max": 7,
       "checks": {
@@ -606,33 +564,369 @@
         "d_roa": false,
         "accruals": true,
         "d_lev": true,
-        "d_liq": null,
-        "shares": false,
+        "d_liq": false,
+        "shares": true,
         "d_margin": null,
-        "d_turn": true
+        "d_turn": null
       },
       "valuation": {
-        "pe_z": -0.87,
-        "ps_z": -1.02,
-        "pb_z": -0.45,
-        "composite_z": -0.87,
-        "weeks": 192
+        "pe_z": -0.2,
+        "ps_z": null,
+        "pb_z": -0.81,
+        "composite_z": -0.51,
+        "weeks": 193
       },
       "ladder": {
         "rungs": [
           {
-            "price": 122.78,
+            "price": 174.2,
             "pct_vs_ma": 0.0,
             "weight": 25
           },
           {
-            "price": 117.86,
-            "pct_vs_ma": -4.0,
+            "price": 145.77,
+            "pct_vs_ma": -16.3,
             "weight": 35
           },
           {
-            "price": 111.25,
-            "pct_vs_ma": -9.4,
+            "price": 119.37,
+            "pct_vs_ma": -31.5,
+            "weight": 40
+          }
+        ],
+        "basis": "p50/p10"
+      }
+    },
+    "JKHY": {
+      "f_score": 5,
+      "f_max": 7,
+      "checks": {
+        "roa": true,
+        "cfo": true,
+        "d_roa": true,
+        "accruals": true,
+        "d_lev": false,
+        "d_liq": false,
+        "shares": true,
+        "d_margin": null,
+        "d_turn": null
+      },
+      "valuation": {
+        "pe_z": -1.92,
+        "ps_z": null,
+        "pb_z": -1.27,
+        "composite_z": -1.59,
+        "weeks": 167
+      },
+      "ladder": {
+        "rungs": [
+          {
+            "price": 160.02,
+            "pct_vs_ma": 0.0,
+            "weight": 25
+          },
+          {
+            "price": 149.45,
+            "pct_vs_ma": -6.6,
+            "weight": 35
+          },
+          {
+            "price": 139.42,
+            "pct_vs_ma": -12.9,
+            "weight": 40
+          }
+        ],
+        "basis": "p50/p10"
+      }
+    },
+    "OXY": {
+      "f_score": 4,
+      "f_max": 7,
+      "checks": {
+        "roa": true,
+        "cfo": true,
+        "d_roa": false,
+        "accruals": true,
+        "d_lev": true,
+        "d_liq": false,
+        "shares": false,
+        "d_margin": null,
+        "d_turn": null
+      },
+      "valuation": {
+        "pe_z": 1.35,
+        "ps_z": null,
+        "pb_z": -0.52,
+        "composite_z": 0.42,
+        "weeks": 193
+      },
+      "ladder": {
+        "rungs": [
+          {
+            "price": 52.37,
+            "pct_vs_ma": 0.0,
+            "weight": 25
+          },
+          {
+            "price": 40.45,
+            "pct_vs_ma": -22.8,
+            "weight": 35
+          },
+          {
+            "price": 34.04,
+            "pct_vs_ma": -35.0,
+            "weight": 40
+          }
+        ],
+        "basis": "p50/p10"
+      }
+    },
+    "HBAN": {
+      "f_score": 5,
+      "f_max": 6,
+      "checks": {
+        "roa": true,
+        "cfo": true,
+        "d_roa": true,
+        "accruals": true,
+        "d_lev": true,
+        "d_liq": null,
+        "shares": false,
+        "d_margin": null,
+        "d_turn": null
+      },
+      "valuation": {
+        "pe_z": -0.41,
+        "ps_z": null,
+        "pb_z": -1.26,
+        "composite_z": -0.83,
+        "weeks": 193
+      },
+      "ladder": {
+        "rungs": [
+          {
+            "price": 13.73,
+            "pct_vs_ma": 0.0,
+            "weight": 25
+          },
+          {
+            "price": 12.36,
+            "pct_vs_ma": -10.0,
+            "weight": 35
+          },
+          {
+            "price": 11.19,
+            "pct_vs_ma": -18.5,
+            "weight": 40
+          }
+        ],
+        "basis": "p50/p10"
+      }
+    },
+    "HAL": {
+      "f_score": 4,
+      "f_max": 7,
+      "checks": {
+        "roa": true,
+        "cfo": true,
+        "d_roa": false,
+        "accruals": true,
+        "d_lev": false,
+        "d_liq": false,
+        "shares": true,
+        "d_margin": null,
+        "d_turn": null
+      },
+      "valuation": {
+        "pe_z": 0.58,
+        "ps_z": null,
+        "pb_z": -0.88,
+        "composite_z": -0.15,
+        "weeks": 193
+      },
+      "ladder": {
+        "rungs": [
+          {
+            "price": 30.52,
+            "pct_vs_ma": 0.0,
+            "weight": 25
+          },
+          {
+            "price": 24.31,
+            "pct_vs_ma": -20.4,
+            "weight": 35
+          },
+          {
+            "price": 19.84,
+            "pct_vs_ma": -35.0,
+            "weight": 40
+          }
+        ],
+        "basis": "p50/p10"
+      }
+    },
+    "NCLH": {
+      "f_score": 4,
+      "f_max": 7,
+      "checks": {
+        "roa": true,
+        "cfo": true,
+        "d_roa": false,
+        "accruals": true,
+        "d_lev": false,
+        "d_liq": true,
+        "shares": false,
+        "d_margin": null,
+        "d_turn": null
+      },
+      "valuation": {
+        "pe_z": -0.39,
+        "ps_z": null,
+        "pb_z": -0.82,
+        "composite_z": -0.6,
+        "weeks": 193
+      },
+      "ladder": {
+        "rungs": [
+          {
+            "price": 19.27,
+            "pct_vs_ma": 0.0,
+            "weight": 25
+          },
+          {
+            "price": 13.3,
+            "pct_vs_ma": -31.0,
+            "weight": 35
+          },
+          {
+            "price": 12.53,
+            "pct_vs_ma": -35.0,
+            "weight": 40
+          }
+        ],
+        "basis": "p50/p10"
+      }
+    },
+    "HSY": {
+      "f_score": 5,
+      "f_max": 7,
+      "checks": {
+        "roa": true,
+        "cfo": true,
+        "d_roa": false,
+        "accruals": true,
+        "d_lev": false,
+        "d_liq": true,
+        "shares": true,
+        "d_margin": null,
+        "d_turn": null
+      },
+      "valuation": {
+        "pe_z": 1.96,
+        "ps_z": null,
+        "pb_z": -0.58,
+        "composite_z": 0.69,
+        "weeks": 193
+      },
+      "ladder": {
+        "rungs": [
+          {
+            "price": 182.07,
+            "pct_vs_ma": 0.0,
+            "weight": 25
+          },
+          {
+            "price": 169.56,
+            "pct_vs_ma": -6.9,
+            "weight": 35
+          },
+          {
+            "price": 153.11,
+            "pct_vs_ma": -15.9,
+            "weight": 40
+          }
+        ],
+        "basis": "p50/p10"
+      }
+    },
+    "GPC": {
+      "f_score": 5,
+      "f_max": 7,
+      "checks": {
+        "roa": true,
+        "cfo": true,
+        "d_roa": false,
+        "accruals": true,
+        "d_lev": true,
+        "d_liq": false,
+        "shares": true,
+        "d_margin": null,
+        "d_turn": null
+      },
+      "valuation": {
+        "pe_z": 2.14,
+        "ps_z": null,
+        "pb_z": -0.57,
+        "composite_z": 0.79,
+        "weeks": 193
+      },
+      "ladder": {
+        "rungs": [
+          {
+            "price": 125.86,
+            "pct_vs_ma": 0.0,
+            "weight": 25
+          },
+          {
+            "price": 114.75,
+            "pct_vs_ma": -8.8,
+            "weight": 35
+          },
+          {
+            "price": 99.4,
+            "pct_vs_ma": -21.0,
+            "weight": 40
+          }
+        ],
+        "basis": "p50/p10"
+      }
+    },
+    "ABT": {
+      "f_score": 5,
+      "f_max": 7,
+      "checks": {
+        "roa": true,
+        "cfo": true,
+        "d_roa": false,
+        "accruals": true,
+        "d_lev": true,
+        "d_liq": false,
+        "shares": true,
+        "d_margin": null,
+        "d_turn": null
+      },
+      "valuation": {
+        "pe_z": 0.41,
+        "ps_z": null,
+        "pb_z": -1.45,
+        "composite_z": -0.52,
+        "weeks": 193
+      },
+      "ladder": {
+        "rungs": [
+          {
+            "price": 107.9,
+            "pct_vs_ma": 0.0,
+            "weight": 25
+          },
+          {
+            "price": 103.39,
+            "pct_vs_ma": -4.2,
+            "weight": 35
+          },
+          {
+            "price": 90.43,
+            "pct_vs_ma": -16.2,
             "weight": 40
           }
         ],
@@ -640,8 +934,8 @@
       }
     },
     "CPT": {
-      "f_score": 7,
-      "f_max": 9,
+      "f_score": 6,
+      "f_max": 7,
       "checks": {
         "roa": true,
         "cfo": true,
@@ -650,30 +944,30 @@
         "d_lev": false,
         "d_liq": true,
         "shares": true,
-        "d_margin": true,
-        "d_turn": false
+        "d_margin": null,
+        "d_turn": null
       },
       "valuation": {
-        "pe_z": -0.38,
-        "ps_z": -0.69,
-        "pb_z": 0.67,
-        "composite_z": -0.38,
-        "weeks": 192
+        "pe_z": -0.42,
+        "ps_z": null,
+        "pb_z": 0.4,
+        "composite_z": -0.01,
+        "weeks": 193
       },
       "ladder": {
         "rungs": [
           {
-            "price": 100.41,
+            "price": 100.37,
             "pct_vs_ma": 0.0,
             "weight": 25
           },
           {
-            "price": 95.06,
+            "price": 95.09,
             "pct_vs_ma": -5.3,
             "weight": 35
           },
           {
-            "price": 85.52,
+            "price": 85.49,
             "pct_vs_ma": -14.8,
             "weight": 40
           }
@@ -681,51 +975,51 @@
         "basis": "p50/p10"
       }
     },
-    "CTSH": {
-      "f_score": 7,
-      "f_max": 9,
+    "BKNG": {
+      "f_score": 5,
+      "f_max": 7,
       "checks": {
         "roa": true,
         "cfo": true,
         "d_roa": false,
         "accruals": true,
-        "d_lev": true,
+        "d_lev": false,
         "d_liq": true,
         "shares": true,
-        "d_margin": false,
-        "d_turn": true
+        "d_margin": null,
+        "d_turn": null
       },
       "valuation": {
-        "pe_z": -0.4,
-        "ps_z": -0.74,
-        "pb_z": -0.88,
-        "composite_z": -0.74,
-        "weeks": 192
+        "pe_z": -1.47,
+        "ps_z": null,
+        "pb_z": null,
+        "composite_z": -1.47,
+        "weeks": 193
       },
       "ladder": {
         "rungs": [
           {
-            "price": 66.84,
+            "price": 162.83,
             "pct_vs_ma": 0.0,
             "weight": 25
           },
           {
-            "price": 62.28,
-            "pct_vs_ma": -6.8,
+            "price": 153.17,
+            "pct_vs_ma": -5.9,
             "weight": 35
           },
           {
-            "price": 52.86,
-            "pct_vs_ma": -20.9,
+            "price": 138.4,
+            "pct_vs_ma": -15.0,
             "weight": 40
           }
         ],
         "basis": "p50/p10"
       }
     },
-    "AOS": {
-      "f_score": 8,
-      "f_max": 9,
+    "CCI": {
+      "f_score": 6,
+      "f_max": 7,
       "checks": {
         "roa": true,
         "cfo": true,
@@ -734,31 +1028,73 @@
         "d_lev": true,
         "d_liq": false,
         "shares": true,
-        "d_margin": true,
-        "d_turn": true
+        "d_margin": null,
+        "d_turn": null
       },
       "valuation": {
-        "pe_z": -0.67,
-        "ps_z": -0.63,
-        "pb_z": -0.65,
-        "composite_z": -0.65,
-        "weeks": 192
+        "pe_z": 1.84,
+        "ps_z": null,
+        "pb_z": null,
+        "composite_z": 1.84,
+        "weeks": 140
       },
       "ladder": {
         "rungs": [
           {
-            "price": 68.23,
+            "price": 89.88,
             "pct_vs_ma": 0.0,
             "weight": 25
           },
           {
-            "price": 64.18,
-            "pct_vs_ma": -5.9,
+            "price": 74.45,
+            "pct_vs_ma": -17.2,
             "weight": 35
           },
           {
-            "price": 57.91,
-            "pct_vs_ma": -15.1,
+            "price": 64.01,
+            "pct_vs_ma": -28.8,
+            "weight": 40
+          }
+        ],
+        "basis": "p50/p10"
+      }
+    },
+    "DPZ": {
+      "f_score": 6,
+      "f_max": 7,
+      "checks": {
+        "roa": true,
+        "cfo": true,
+        "d_roa": true,
+        "accruals": true,
+        "d_lev": false,
+        "d_liq": true,
+        "shares": true,
+        "d_margin": null,
+        "d_turn": null
+      },
+      "valuation": {
+        "pe_z": -1.1,
+        "ps_z": null,
+        "pb_z": null,
+        "composite_z": -1.1,
+        "weeks": 193
+      },
+      "ladder": {
+        "rungs": [
+          {
+            "price": 389.23,
+            "pct_vs_ma": 0.0,
+            "weight": 25
+          },
+          {
+            "price": 348.35,
+            "pct_vs_ma": -10.5,
+            "weight": 35
+          },
+          {
+            "price": 309.42,
+            "pct_vs_ma": -20.5,
             "weight": 40
           }
         ],
@@ -767,7 +1103,7 @@
     },
     "BG": {
       "f_score": 3,
-      "f_max": 9,
+      "f_max": 7,
       "checks": {
         "roa": true,
         "cfo": true,
@@ -776,15 +1112,15 @@
         "d_lev": false,
         "d_liq": false,
         "shares": false,
-        "d_margin": false,
-        "d_turn": false
+        "d_margin": null,
+        "d_turn": null
       },
       "valuation": {
-        "pe_z": 1.36,
-        "ps_z": 0.39,
-        "pb_z": -0.97,
-        "composite_z": 0.39,
-        "weeks": 192
+        "pe_z": 1.25,
+        "ps_z": null,
+        "pb_z": -1.15,
+        "composite_z": 0.05,
+        "weeks": 193
       },
       "ladder": {
         "rungs": [
@@ -794,97 +1130,139 @@
             "weight": 25
           },
           {
-            "price": 82.5,
-            "pct_vs_ma": -11.1,
+            "price": 82.66,
+            "pct_vs_ma": -11.0,
             "weight": 35
           },
           {
-            "price": 75.78,
-            "pct_vs_ma": -18.4,
+            "price": 76.01,
+            "pct_vs_ma": -18.1,
             "weight": 40
           }
         ],
         "basis": "p50/p10"
       }
     },
-    "KMB": {
-      "f_score": 5,
-      "f_max": 9,
+    "AOS": {
+      "f_score": 6,
+      "f_max": 7,
       "checks": {
         "roa": true,
         "cfo": true,
-        "d_roa": false,
+        "d_roa": true,
         "accruals": true,
         "d_lev": true,
         "d_liq": false,
         "shares": true,
-        "d_margin": false,
-        "d_turn": false
+        "d_margin": null,
+        "d_turn": null
       },
       "valuation": {
-        "pe_z": -0.19,
-        "ps_z": 0.25,
-        "pb_z": -1.44,
-        "composite_z": -0.19,
-        "weeks": 192
+        "pe_z": -0.73,
+        "ps_z": null,
+        "pb_z": -0.92,
+        "composite_z": -0.82,
+        "weeks": 193
       },
       "ladder": {
         "rungs": [
           {
-            "price": 112.99,
+            "price": 68.24,
             "pct_vs_ma": 0.0,
             "weight": 25
           },
           {
-            "price": 106.55,
-            "pct_vs_ma": -5.7,
+            "price": 64.22,
+            "pct_vs_ma": -5.9,
             "weight": 35
           },
           {
-            "price": 93.81,
-            "pct_vs_ma": -17.0,
+            "price": 58.02,
+            "pct_vs_ma": -15.0,
             "weight": 40
           }
         ],
         "basis": "p50/p10"
       }
     },
-    "NCLH": {
-      "f_score": 5,
-      "f_max": 9,
+    "ISRG": {
+      "f_score": 4,
+      "f_max": 4,
+      "checks": {
+        "roa": null,
+        "cfo": true,
+        "d_roa": null,
+        "accruals": null,
+        "d_lev": true,
+        "d_liq": true,
+        "shares": true,
+        "d_margin": null,
+        "d_turn": null
+      },
+      "valuation": {
+        "pe_z": null,
+        "ps_z": null,
+        "pb_z": -1.39,
+        "composite_z": -1.39,
+        "weeks": 193
+      },
+      "ladder": {
+        "rungs": [
+          {
+            "price": 428.17,
+            "pct_vs_ma": 0.0,
+            "weight": 25
+          },
+          {
+            "price": 399.83,
+            "pct_vs_ma": -6.6,
+            "weight": 35
+          },
+          {
+            "price": 354.45,
+            "pct_vs_ma": -17.2,
+            "weight": 40
+          }
+        ],
+        "basis": "p50/p10"
+      }
+    },
+    "CLX": {
+      "f_score": 4,
+      "f_max": 7,
       "checks": {
         "roa": true,
         "cfo": true,
         "d_roa": false,
         "accruals": true,
         "d_lev": false,
-        "d_liq": true,
-        "shares": false,
-        "d_margin": true,
-        "d_turn": false
+        "d_liq": false,
+        "shares": true,
+        "d_margin": null,
+        "d_turn": null
       },
       "valuation": {
-        "pe_z": -0.42,
-        "ps_z": -0.81,
-        "pb_z": -0.83,
-        "composite_z": -0.81,
-        "weeks": 192
+        "pe_z": -0.9,
+        "ps_z": null,
+        "pb_z": 3.83,
+        "composite_z": 1.47,
+        "weeks": 167
       },
       "ladder": {
         "rungs": [
           {
-            "price": 19.26,
+            "price": 121.72,
             "pct_vs_ma": 0.0,
             "weight": 25
           },
           {
-            "price": 13.29,
-            "pct_vs_ma": -31.0,
+            "price": 108.05,
+            "pct_vs_ma": -11.2,
             "weight": 35
           },
           {
-            "price": 12.52,
-            "pct_vs_ma": -35.0,
+            "price": 91.38,
+            "pct_vs_ma": -24.9,
             "weight": 40
           }
         ],
@@ -892,8 +1270,8 @@
       }
     },
     "EXE": {
-      "f_score": 8,
-      "f_max": 9,
+      "f_score": 6,
+      "f_max": 7,
       "checks": {
         "roa": true,
         "cfo": true,
@@ -902,30 +1280,30 @@
         "d_lev": true,
         "d_liq": true,
         "shares": false,
-        "d_margin": true,
-        "d_turn": true
+        "d_margin": null,
+        "d_turn": null
       },
       "valuation": {
-        "pe_z": 1.43,
-        "ps_z": -0.43,
-        "pb_z": -0.5,
-        "composite_z": -0.43,
-        "weeks": 192
+        "pe_z": 1.32,
+        "ps_z": null,
+        "pb_z": -0.74,
+        "composite_z": 0.29,
+        "weeks": 193
       },
       "ladder": {
         "rungs": [
           {
-            "price": 87.75,
+            "price": 87.79,
             "pct_vs_ma": 0.0,
             "weight": 25
           },
           {
-            "price": 84.24,
+            "price": 84.28,
             "pct_vs_ma": -4.0,
             "weight": 35
           },
           {
-            "price": 80.73,
+            "price": 80.77,
             "pct_vs_ma": -8.0,
             "weight": 40
           }
@@ -933,278 +1311,26 @@
         "basis": "p50/p10"
       }
     },
-    "CCI": {
+    "INVH": {
       "f_score": 6,
-      "f_max": 9,
-      "checks": {
-        "roa": true,
-        "cfo": true,
-        "d_roa": true,
-        "accruals": true,
-        "d_lev": true,
-        "d_liq": false,
-        "shares": true,
-        "d_margin": false,
-        "d_turn": false
-      },
-      "valuation": {
-        "pe_z": 1.89,
-        "ps_z": 0.73,
-        "pb_z": null,
-        "composite_z": 1.31,
-        "weeks": 192
-      },
-      "ladder": {
-        "rungs": [
-          {
-            "price": 90.03,
-            "pct_vs_ma": 0.0,
-            "weight": 25
-          },
-          {
-            "price": 74.55,
-            "pct_vs_ma": -17.2,
-            "weight": 35
-          },
-          {
-            "price": 64.06,
-            "pct_vs_ma": -28.8,
-            "weight": 40
-          }
-        ],
-        "basis": "p50/p10"
-      }
-    },
-    "ELV": {
-      "f_score": 4,
       "f_max": 7,
       "checks": {
         "roa": true,
         "cfo": true,
-        "d_roa": false,
-        "accruals": false,
+        "d_roa": true,
+        "accruals": true,
         "d_lev": false,
-        "d_liq": null,
+        "d_liq": true,
         "shares": true,
         "d_margin": null,
-        "d_turn": true
+        "d_turn": null
       },
       "valuation": {
-        "pe_z": -0.28,
-        "ps_z": -0.95,
-        "pb_z": -0.82,
-        "composite_z": -0.82,
-        "weeks": 192
-      },
-      "ladder": {
-        "rungs": [
-          {
-            "price": 407.66,
-            "pct_vs_ma": 0.0,
-            "weight": 25
-          },
-          {
-            "price": 347.51,
-            "pct_vs_ma": -14.8,
-            "weight": 35
-          },
-          {
-            "price": 286.16,
-            "pct_vs_ma": -29.8,
-            "weight": 40
-          }
-        ],
-        "basis": "p50/p10"
-      }
-    },
-    "CI": {
-      "f_score": 7,
-      "f_max": 9,
-      "checks": {
-        "roa": true,
-        "cfo": true,
-        "d_roa": true,
-        "accruals": true,
-        "d_lev": false,
-        "d_liq": true,
-        "shares": true,
-        "d_margin": false,
-        "d_turn": true
-      },
-      "valuation": {
-        "pe_z": -0.99,
-        "ps_z": -1.38,
-        "pb_z": -0.91,
-        "composite_z": -0.99,
-        "weeks": 192
-      },
-      "ladder": {
-        "rungs": [
-          {
-            "price": 287.13,
-            "pct_vs_ma": 0.0,
-            "weight": 25
-          },
-          {
-            "price": 274.73,
-            "pct_vs_ma": -4.3,
-            "weight": 35
-          },
-          {
-            "price": 263.25,
-            "pct_vs_ma": -8.3,
-            "weight": 40
-          }
-        ],
-        "basis": "p50/p10"
-      }
-    },
-    "CARR": {
-      "f_score": 4,
-      "f_max": 9,
-      "checks": {
-        "roa": true,
-        "cfo": true,
-        "d_roa": false,
-        "accruals": true,
-        "d_lev": false,
-        "d_liq": false,
-        "shares": true,
-        "d_margin": false,
-        "d_turn": false
-      },
-      "valuation": {
-        "pe_z": 0.58,
-        "ps_z": -1.06,
-        "pb_z": -1.23,
-        "composite_z": -1.06,
-        "weeks": 192
-      },
-      "ladder": {
-        "rungs": [
-          {
-            "price": 58.92,
-            "pct_vs_ma": 0.0,
-            "weight": 25
-          },
-          {
-            "price": 56.04,
-            "pct_vs_ma": -4.9,
-            "weight": 35
-          },
-          {
-            "price": 53.63,
-            "pct_vs_ma": -9.0,
-            "weight": 40
-          }
-        ],
-        "basis": "p50/p10"
-      }
-    },
-    "BR": {
-      "f_score": 8,
-      "f_max": 9,
-      "checks": {
-        "roa": true,
-        "cfo": true,
-        "d_roa": true,
-        "accruals": true,
-        "d_lev": false,
-        "d_liq": true,
-        "shares": true,
-        "d_margin": true,
-        "d_turn": true
-      },
-      "valuation": {
-        "pe_z": -1.93,
-        "ps_z": -1.41,
-        "pb_z": -1.29,
-        "composite_z": -1.41,
-        "weeks": 166
-      },
-      "ladder": {
-        "rungs": [
-          {
-            "price": 190.31,
-            "pct_vs_ma": 0.0,
-            "weight": 25
-          },
-          {
-            "price": 169.4,
-            "pct_vs_ma": -11.0,
-            "weight": 35
-          },
-          {
-            "price": 148.8,
-            "pct_vs_ma": -21.8,
-            "weight": 40
-          }
-        ],
-        "basis": "p50/p10"
-      }
-    },
-    "KHC": {
-      "f_score": 5,
-      "f_max": 9,
-      "checks": {
-        "roa": false,
-        "cfo": true,
-        "d_roa": false,
-        "accruals": true,
-        "d_lev": false,
-        "d_liq": true,
-        "shares": true,
-        "d_margin": false,
-        "d_turn": true
-      },
-      "valuation": {
-        "pe_z": -1.44,
-        "ps_z": -0.18,
-        "pb_z": 0.62,
-        "composite_z": -0.18,
-        "weeks": 192
-      },
-      "ladder": {
-        "rungs": [
-          {
-            "price": 26.93,
-            "pct_vs_ma": 0.0,
-            "weight": 25
-          },
-          {
-            "price": 23.5,
-            "pct_vs_ma": -12.7,
-            "weight": 35
-          },
-          {
-            "price": 20.44,
-            "pct_vs_ma": -24.1,
-            "weight": 40
-          }
-        ],
-        "basis": "p50/p10"
-      }
-    },
-    "INVH": {
-      "f_score": 7,
-      "f_max": 9,
-      "checks": {
-        "roa": true,
-        "cfo": true,
-        "d_roa": true,
-        "accruals": true,
-        "d_lev": false,
-        "d_liq": true,
-        "shares": true,
-        "d_margin": false,
-        "d_turn": true
-      },
-      "valuation": {
-        "pe_z": -1.47,
-        "ps_z": -1.22,
-        "pb_z": -0.24,
-        "composite_z": -1.22,
-        "weeks": 192
+        "pe_z": -1.54,
+        "ps_z": null,
+        "pb_z": -0.51,
+        "composite_z": -1.02,
+        "weeks": 193
       },
       "ladder": {
         "rungs": [
@@ -1214,8 +1340,8 @@
             "weight": 25
           },
           {
-            "price": 27.39,
-            "pct_vs_ma": -6.7,
+            "price": 27.33,
+            "pct_vs_ma": -6.9,
             "weight": 35
           },
           {
@@ -1227,387 +1353,177 @@
         "basis": "p50/p10"
       }
     },
-    "UBER": {
+    "ODFL": {
       "f_score": 6,
-      "f_max": 9,
+      "f_max": 7,
       "checks": {
         "roa": true,
         "cfo": true,
         "d_roa": false,
         "accruals": true,
-        "d_lev": false,
+        "d_lev": true,
         "d_liq": true,
         "shares": true,
-        "d_margin": true,
-        "d_turn": false
+        "d_margin": null,
+        "d_turn": null
       },
       "valuation": {
-        "pe_z": -0.88,
-        "ps_z": -1.43,
-        "pb_z": -1.44,
-        "composite_z": -1.43,
-        "weeks": 192
+        "pe_z": -0.92,
+        "ps_z": null,
+        "pb_z": -1.09,
+        "composite_z": -1.01,
+        "weeks": 193
       },
       "ladder": {
         "rungs": [
           {
-            "price": 68.39,
+            "price": 182.39,
             "pct_vs_ma": 0.0,
             "weight": 25
           },
           {
-            "price": 58.58,
-            "pct_vs_ma": -14.4,
+            "price": 169.32,
+            "pct_vs_ma": -7.2,
             "weight": 35
           },
           {
-            "price": 55.84,
-            "pct_vs_ma": -18.4,
+            "price": 148.21,
+            "pct_vs_ma": -18.7,
             "weight": 40
           }
         ],
         "basis": "p50/p10"
       }
     },
-    "PEP": {
+    "KMB": {
       "f_score": 5,
-      "f_max": 9,
+      "f_max": 7,
       "checks": {
         "roa": true,
         "cfo": true,
         "d_roa": false,
-        "accruals": true,
-        "d_lev": false,
-        "d_liq": true,
-        "shares": true,
-        "d_margin": false,
-        "d_turn": false
-      },
-      "valuation": {
-        "pe_z": 0.28,
-        "ps_z": -0.92,
-        "pb_z": -1.34,
-        "composite_z": -0.92,
-        "weeks": 192
-      },
-      "ladder": {
-        "rungs": [
-          {
-            "price": 146.51,
-            "pct_vs_ma": 0.0,
-            "weight": 25
-          },
-          {
-            "price": 136.65,
-            "pct_vs_ma": -6.7,
-            "weight": 35
-          },
-          {
-            "price": 123.23,
-            "pct_vs_ma": -15.9,
-            "weight": 40
-          }
-        ],
-        "basis": "p50/p10"
-      }
-    },
-    "TYL": {
-      "f_score": 8,
-      "f_max": 9,
-      "checks": {
-        "roa": true,
-        "cfo": true,
-        "d_roa": true,
         "accruals": true,
         "d_lev": true,
         "d_liq": false,
         "shares": true,
-        "d_margin": true,
-        "d_turn": true
+        "d_margin": null,
+        "d_turn": null
       },
       "valuation": {
-        "pe_z": -1.1,
-        "ps_z": -0.76,
-        "pb_z": -0.9,
-        "composite_z": -0.9,
-        "weeks": 192
-      },
-      "ladder": {
-        "rungs": [
-          {
-            "price": 452.47,
-            "pct_vs_ma": 0.0,
-            "weight": 25
-          },
-          {
-            "price": 398.46,
-            "pct_vs_ma": -11.9,
-            "weight": 35
-          },
-          {
-            "price": 313.54,
-            "pct_vs_ma": -30.7,
-            "weight": 40
-          }
-        ],
-        "basis": "p50/p10"
-      }
-    },
-    "ACN": {
-      "f_score": 6,
-      "f_max": 9,
-      "checks": {
-        "roa": true,
-        "cfo": true,
-        "d_roa": false,
-        "accruals": true,
-        "d_lev": false,
-        "d_liq": true,
-        "shares": true,
-        "d_margin": true,
-        "d_turn": false
-      },
-      "valuation": {
-        "pe_z": -0.83,
-        "ps_z": -0.77,
-        "pb_z": -0.7,
-        "composite_z": -0.77,
-        "weeks": 157
-      },
-      "ladder": {
-        "rungs": [
-          {
-            "price": 272.93,
-            "pct_vs_ma": 0.0,
-            "weight": 25
-          },
-          {
-            "price": 223.11,
-            "pct_vs_ma": -18.3,
-            "weight": 35
-          },
-          {
-            "price": 177.4,
-            "pct_vs_ma": -35.0,
-            "weight": 40
-          }
-        ],
-        "basis": "p50/p10"
-      }
-    },
-    "KKR": {
-      "f_score": 6,
-      "f_max": 9,
-      "checks": {
-        "roa": true,
-        "cfo": true,
-        "d_roa": false,
-        "accruals": false,
-        "d_lev": true,
-        "d_liq": true,
-        "shares": true,
-        "d_margin": true,
-        "d_turn": false
-      },
-      "valuation": {
-        "pe_z": 0.43,
-        "ps_z": -0.96,
-        "pb_z": -1.07,
+        "pe_z": -0.42,
+        "ps_z": null,
+        "pb_z": -1.5,
         "composite_z": -0.96,
-        "weeks": 192
+        "weeks": 193
       },
       "ladder": {
         "rungs": [
           {
-            "price": 101.0,
+            "price": 112.96,
             "pct_vs_ma": 0.0,
             "weight": 25
           },
           {
-            "price": 96.3,
-            "pct_vs_ma": -4.7,
+            "price": 106.51,
+            "pct_vs_ma": -5.7,
             "weight": 35
           },
           {
-            "price": 91.94,
-            "pct_vs_ma": -9.0,
+            "price": 93.82,
+            "pct_vs_ma": -16.9,
             "weight": 40
           }
         ],
         "basis": "p50/p10"
       }
     },
-    "TPL": {
-      "f_score": 5,
-      "f_max": 9,
+    "BX": {
+      "f_score": 4,
+      "f_max": 6,
       "checks": {
         "roa": true,
         "cfo": true,
         "d_roa": false,
         "accruals": true,
         "d_lev": true,
-        "d_liq": false,
-        "shares": true,
-        "d_margin": false,
-        "d_turn": false
+        "d_liq": null,
+        "shares": false,
+        "d_margin": null,
+        "d_turn": null
       },
       "valuation": {
-        "pe_z": -1.17,
-        "ps_z": -1.19,
-        "pb_z": -1.33,
-        "composite_z": -1.19,
-        "weeks": 192
+        "pe_z": -0.98,
+        "ps_z": null,
+        "pb_z": -0.71,
+        "composite_z": -0.84,
+        "weeks": 193
       },
       "ladder": {
         "rungs": [
           {
-            "price": 298.11,
+            "price": 122.93,
             "pct_vs_ma": 0.0,
             "weight": 25
           },
           {
-            "price": 264.95,
-            "pct_vs_ma": -11.1,
+            "price": 118.01,
+            "pct_vs_ma": -4.0,
             "weight": 35
           },
           {
-            "price": 243.11,
-            "pct_vs_ma": -18.5,
+            "price": 111.44,
+            "pct_vs_ma": -9.3,
             "weight": 40
           }
         ],
         "basis": "p50/p10"
       }
     },
-    "ON": {
-      "f_score": 4,
-      "f_max": 9,
-      "checks": {
-        "roa": true,
-        "cfo": true,
-        "d_roa": false,
-        "accruals": true,
-        "d_lev": false,
-        "d_liq": false,
-        "shares": true,
-        "d_margin": false,
-        "d_turn": false
-      },
-      "valuation": {
-        "pe_z": 1.45,
-        "ps_z": 0.35,
-        "pb_z": -0.44,
-        "composite_z": 0.35,
-        "weeks": 192
-      },
-      "ladder": {
-        "rungs": [
-          {
-            "price": 70.87,
-            "pct_vs_ma": 0.0,
-            "weight": 25
-          },
-          {
-            "price": 55.49,
-            "pct_vs_ma": -21.7,
-            "weight": 35
-          },
-          {
-            "price": 46.07,
-            "pct_vs_ma": -35.0,
-            "weight": 40
-          }
-        ],
-        "basis": "p50/p10"
-      }
-    },
-    "OTIS": {
+    "CTSH": {
       "f_score": 6,
-      "f_max": 9,
+      "f_max": 7,
       "checks": {
         "roa": true,
         "cfo": true,
         "d_roa": false,
         "accruals": true,
-        "d_lev": false,
-        "d_liq": false,
+        "d_lev": true,
+        "d_liq": true,
         "shares": true,
-        "d_margin": true,
-        "d_turn": true
+        "d_margin": null,
+        "d_turn": null
       },
       "valuation": {
-        "pe_z": -0.58,
-        "ps_z": -1.07,
-        "pb_z": null,
-        "composite_z": -0.82,
-        "weeks": 192
+        "pe_z": -0.84,
+        "ps_z": null,
+        "pb_z": -1.23,
+        "composite_z": -1.03,
+        "weeks": 193
       },
       "ladder": {
         "rungs": [
           {
-            "price": 84.67,
+            "price": 66.84,
             "pct_vs_ma": 0.0,
             "weight": 25
           },
           {
-            "price": 72.59,
-            "pct_vs_ma": -14.3,
+            "price": 62.22,
+            "pct_vs_ma": -6.9,
             "weight": 35
           },
           {
-            "price": 68.51,
-            "pct_vs_ma": -19.1,
+            "price": 52.98,
+            "pct_vs_ma": -20.7,
             "weight": 40
           }
         ],
         "basis": "p50/p10"
       }
     },
-    "CLX": {
-      "f_score": 4,
-      "f_max": 9,
-      "checks": {
-        "roa": true,
-        "cfo": true,
-        "d_roa": false,
-        "accruals": true,
-        "d_lev": false,
-        "d_liq": false,
-        "shares": true,
-        "d_margin": false,
-        "d_turn": false
-      },
-      "valuation": {
-        "pe_z": -0.91,
-        "ps_z": -0.06,
-        "pb_z": 3.98,
-        "composite_z": -0.06,
-        "weeks": 166
-      },
-      "ladder": {
-        "rungs": [
-          {
-            "price": 121.8,
-            "pct_vs_ma": 0.0,
-            "weight": 25
-          },
-          {
-            "price": 108.08,
-            "pct_vs_ma": -11.3,
-            "weight": 35
-          },
-          {
-            "price": 91.41,
-            "pct_vs_ma": -25.0,
-            "weight": 40
-          }
-        ],
-        "basis": "p50/p10"
-      }
-    },
-    "BKNG": {
-      "f_score": 6,
-      "f_max": 8,
+    "ADSK": {
+      "f_score": 5,
+      "f_max": 7,
       "checks": {
         "roa": true,
         "cfo": true,
@@ -1617,39 +1533,39 @@
         "d_liq": true,
         "shares": true,
         "d_margin": null,
-        "d_turn": true
+        "d_turn": null
       },
       "valuation": {
-        "pe_z": -1.62,
-        "ps_z": -2.02,
-        "pb_z": null,
-        "composite_z": -1.82,
-        "weeks": 192
+        "pe_z": -1.48,
+        "ps_z": null,
+        "pb_z": -1.37,
+        "composite_z": -1.43,
+        "weeks": 189
       },
       "ladder": {
         "rungs": [
           {
-            "price": 162.96,
+            "price": 250.29,
             "pct_vs_ma": 0.0,
             "weight": 25
           },
           {
-            "price": 153.17,
-            "pct_vs_ma": -6.0,
+            "price": 226.31,
+            "pct_vs_ma": -9.6,
             "weight": 35
           },
           {
-            "price": 138.51,
-            "pct_vs_ma": -15.0,
+            "price": 211.36,
+            "pct_vs_ma": -15.6,
             "weight": 40
           }
         ],
         "basis": "p50/p10"
       }
     },
-    "TMUS": {
-      "f_score": 6,
-      "f_max": 9,
+    "PEP": {
+      "f_score": 5,
+      "f_max": 7,
       "checks": {
         "roa": true,
         "cfo": true,
@@ -1658,82 +1574,40 @@
         "d_lev": false,
         "d_liq": true,
         "shares": true,
-        "d_margin": false,
-        "d_turn": true
+        "d_margin": null,
+        "d_turn": null
       },
       "valuation": {
-        "pe_z": -0.91,
-        "ps_z": -1.02,
-        "pb_z": -0.34,
-        "composite_z": -0.91,
-        "weeks": 192
+        "pe_z": -0.04,
+        "ps_z": null,
+        "pb_z": -1.55,
+        "composite_z": -0.8,
+        "weeks": 193
       },
       "ladder": {
         "rungs": [
           {
-            "price": 182.46,
+            "price": 146.41,
             "pct_vs_ma": 0.0,
             "weight": 25
           },
           {
-            "price": 168.67,
-            "pct_vs_ma": -7.6,
+            "price": 136.56,
+            "pct_vs_ma": -6.7,
             "weight": 35
           },
           {
-            "price": 155.18,
-            "pct_vs_ma": -15.0,
+            "price": 123.24,
+            "pct_vs_ma": -15.8,
             "weight": 40
           }
         ],
         "basis": "p50/p10"
       }
     },
-    "VICI": {
-      "f_score": 6,
-      "f_max": 9,
-      "checks": {
-        "roa": true,
-        "cfo": true,
-        "d_roa": true,
-        "accruals": false,
-        "d_lev": true,
-        "d_liq": false,
-        "shares": false,
-        "d_margin": true,
-        "d_turn": true
-      },
-      "valuation": {
-        "pe_z": -0.88,
-        "ps_z": -1.49,
-        "pb_z": -1.86,
-        "composite_z": -1.49,
-        "weeks": 192
-      },
-      "ladder": {
-        "rungs": [
-          {
-            "price": 26.78,
-            "pct_vs_ma": 0.0,
-            "weight": 25
-          },
-          {
-            "price": 25.55,
-            "pct_vs_ma": -4.6,
-            "weight": 35
-          },
-          {
-            "price": 23.54,
-            "pct_vs_ma": -12.1,
-            "weight": 40
-          }
-        ],
-        "basis": "p50/p10"
-      }
-    },
-    "BRO": {
+    "SYK": {
       "f_score": 4,
-      "f_max": 9,
+      "f_max": 7,
       "checks": {
         "roa": true,
         "cfo": true,
@@ -1741,41 +1615,335 @@
         "accruals": true,
         "d_lev": false,
         "d_liq": false,
+        "shares": true,
+        "d_margin": null,
+        "d_turn": null
+      },
+      "valuation": {
+        "pe_z": -1.68,
+        "ps_z": null,
+        "pb_z": -1.83,
+        "composite_z": -1.75,
+        "weeks": 193
+      },
+      "ladder": {
+        "rungs": [
+          {
+            "price": 328.67,
+            "pct_vs_ma": 0.0,
+            "weight": 25
+          },
+          {
+            "price": 310.74,
+            "pct_vs_ma": -5.5,
+            "weight": 35
+          },
+          {
+            "price": 278.91,
+            "pct_vs_ma": -15.1,
+            "weight": 40
+          }
+        ],
+        "basis": "p50/p10"
+      }
+    },
+    "KHC": {
+      "f_score": 4,
+      "f_max": 7,
+      "checks": {
+        "roa": false,
+        "cfo": true,
+        "d_roa": false,
+        "accruals": true,
+        "d_lev": false,
+        "d_liq": true,
+        "shares": true,
+        "d_margin": null,
+        "d_turn": null
+      },
+      "valuation": {
+        "pe_z": -1.44,
+        "ps_z": null,
+        "pb_z": 0.27,
+        "composite_z": -0.58,
+        "weeks": 193
+      },
+      "ladder": {
+        "rungs": [
+          {
+            "price": 26.89,
+            "pct_vs_ma": 0.0,
+            "weight": 25
+          },
+          {
+            "price": 23.5,
+            "pct_vs_ma": -12.6,
+            "weight": 35
+          },
+          {
+            "price": 20.46,
+            "pct_vs_ma": -23.9,
+            "weight": 40
+          }
+        ],
+        "basis": "p50/p10"
+      }
+    },
+    "TYL": {
+      "f_score": 6,
+      "f_max": 7,
+      "checks": {
+        "roa": true,
+        "cfo": true,
+        "d_roa": true,
+        "accruals": true,
+        "d_lev": true,
+        "d_liq": false,
+        "shares": true,
+        "d_margin": null,
+        "d_turn": null
+      },
+      "valuation": {
+        "pe_z": -1.14,
+        "ps_z": null,
+        "pb_z": -0.99,
+        "composite_z": -1.06,
+        "weeks": 193
+      },
+      "ladder": {
+        "rungs": [
+          {
+            "price": 452.93,
+            "pct_vs_ma": 0.0,
+            "weight": 25
+          },
+          {
+            "price": 399.19,
+            "pct_vs_ma": -11.9,
+            "weight": 35
+          },
+          {
+            "price": 313.87,
+            "pct_vs_ma": -30.7,
+            "weight": 40
+          }
+        ],
+        "basis": "p50/p10"
+      }
+    },
+    "GPN": {
+      "f_score": 5,
+      "f_max": 7,
+      "checks": {
+        "roa": true,
+        "cfo": true,
+        "d_roa": false,
+        "accruals": true,
+        "d_lev": false,
+        "d_liq": true,
+        "shares": true,
+        "d_margin": null,
+        "d_turn": null
+      },
+      "valuation": {
+        "pe_z": -0.63,
+        "ps_z": null,
+        "pb_z": -0.74,
+        "composite_z": -0.69,
+        "weeks": 193
+      },
+      "ladder": {
+        "rungs": [
+          {
+            "price": 95.18,
+            "pct_vs_ma": 0.0,
+            "weight": 25
+          },
+          {
+            "price": 73.91,
+            "pct_vs_ma": -22.3,
+            "weight": 35
+          },
+          {
+            "price": 63.22,
+            "pct_vs_ma": -33.6,
+            "weight": 40
+          }
+        ],
+        "basis": "p50/p10"
+      }
+    },
+    "AXON": {
+      "f_score": 4,
+      "f_max": 7,
+      "checks": {
+        "roa": true,
+        "cfo": true,
+        "d_roa": false,
+        "accruals": true,
+        "d_lev": false,
+        "d_liq": true,
         "shares": false,
-        "d_margin": true,
-        "d_turn": false
+        "d_margin": null,
+        "d_turn": null
+      },
+      "valuation": {
+        "pe_z": 1.08,
+        "ps_z": null,
+        "pb_z": -1.17,
+        "composite_z": -0.04,
+        "weeks": 193
+      },
+      "ladder": {
+        "rungs": [
+          {
+            "price": 432.89,
+            "pct_vs_ma": 0.0,
+            "weight": 25
+          },
+          {
+            "price": 406.16,
+            "pct_vs_ma": -6.2,
+            "weight": 35
+          },
+          {
+            "price": 327.29,
+            "pct_vs_ma": -24.4,
+            "weight": 40
+          }
+        ],
+        "basis": "p50/p10"
+      }
+    },
+    "ELV": {
+      "f_score": 3,
+      "f_max": 6,
+      "checks": {
+        "roa": true,
+        "cfo": true,
+        "d_roa": false,
+        "accruals": false,
+        "d_lev": false,
+        "d_liq": null,
+        "shares": true,
+        "d_margin": null,
+        "d_turn": null
+      },
+      "valuation": {
+        "pe_z": -0.55,
+        "ps_z": null,
+        "pb_z": -1.0,
+        "composite_z": -0.78,
+        "weeks": 193
+      },
+      "ladder": {
+        "rungs": [
+          {
+            "price": 407.21,
+            "pct_vs_ma": 0.0,
+            "weight": 25
+          },
+          {
+            "price": 347.52,
+            "pct_vs_ma": -14.7,
+            "weight": 35
+          },
+          {
+            "price": 286.04,
+            "pct_vs_ma": -29.8,
+            "weight": 40
+          }
+        ],
+        "basis": "p50/p10"
+      }
+    },
+    "VRSK": {
+      "f_score": 6,
+      "f_max": 7,
+      "checks": {
+        "roa": true,
+        "cfo": true,
+        "d_roa": false,
+        "accruals": true,
+        "d_lev": true,
+        "d_liq": true,
+        "shares": true,
+        "d_margin": null,
+        "d_turn": null
       },
       "valuation": {
         "pe_z": -0.73,
-        "ps_z": -0.98,
-        "pb_z": -1.59,
-        "composite_z": -0.98,
-        "weeks": 192
+        "ps_z": null,
+        "pb_z": -0.42,
+        "composite_z": -0.57,
+        "weeks": 193
       },
       "ladder": {
         "rungs": [
           {
-            "price": 81.76,
+            "price": 233.3,
             "pct_vs_ma": 0.0,
             "weight": 25
           },
           {
-            "price": 70.1,
-            "pct_vs_ma": -14.3,
+            "price": 199.45,
+            "pct_vs_ma": -14.5,
             "weight": 35
           },
           {
-            "price": 59.6,
-            "pct_vs_ma": -27.1,
+            "price": 175.19,
+            "pct_vs_ma": -24.9,
             "weight": 40
           }
         ],
         "basis": "p50/p10"
       }
     },
-    "DPZ": {
-      "f_score": 8,
-      "f_max": 9,
+    "SNPS": {
+      "f_score": 3,
+      "f_max": 7,
+      "checks": {
+        "roa": true,
+        "cfo": true,
+        "d_roa": false,
+        "accruals": true,
+        "d_lev": false,
+        "d_liq": false,
+        "shares": false,
+        "d_margin": null,
+        "d_turn": null
+      },
+      "valuation": {
+        "pe_z": 0.21,
+        "ps_z": null,
+        "pb_z": -1.59,
+        "composite_z": -0.69,
+        "weeks": 202
+      },
+      "ladder": {
+        "rungs": [
+          {
+            "price": 481.03,
+            "pct_vs_ma": 0.0,
+            "weight": 25
+          },
+          {
+            "price": 435.05,
+            "pct_vs_ma": -9.6,
+            "weight": 35
+          },
+          {
+            "price": 397.41,
+            "pct_vs_ma": -17.4,
+            "weight": 40
+          }
+        ],
+        "basis": "p50/p10"
+      }
+    },
+    "CI": {
+      "f_score": 6,
+      "f_max": 7,
       "checks": {
         "roa": true,
         "cfo": true,
@@ -1784,114 +1952,72 @@
         "d_lev": false,
         "d_liq": true,
         "shares": true,
-        "d_margin": true,
-        "d_turn": true
+        "d_margin": null,
+        "d_turn": null
       },
       "valuation": {
-        "pe_z": -1.23,
-        "ps_z": -1.03,
-        "pb_z": null,
-        "composite_z": -1.13,
-        "weeks": 192
+        "pe_z": -1.12,
+        "ps_z": null,
+        "pb_z": -1.48,
+        "composite_z": -1.3,
+        "weeks": 193
       },
       "ladder": {
         "rungs": [
           {
-            "price": 389.06,
+            "price": 287.06,
             "pct_vs_ma": 0.0,
             "weight": 25
           },
           {
-            "price": 348.14,
-            "pct_vs_ma": -10.5,
+            "price": 274.66,
+            "pct_vs_ma": -4.3,
             "weight": 35
           },
           {
-            "price": 309.24,
-            "pct_vs_ma": -20.5,
+            "price": 263.18,
+            "pct_vs_ma": -8.3,
             "weight": 40
           }
         ],
         "basis": "p50/p10"
       }
     },
-    "MAA": {
-      "f_score": 6,
-      "f_max": 9,
+    "ON": {
+      "f_score": 4,
+      "f_max": 7,
       "checks": {
         "roa": true,
         "cfo": true,
         "d_roa": false,
         "accruals": true,
-        "d_lev": true,
-        "d_liq": true,
+        "d_lev": false,
+        "d_liq": false,
         "shares": true,
-        "d_margin": false,
-        "d_turn": false
+        "d_margin": null,
+        "d_turn": null
       },
       "valuation": {
-        "pe_z": 0.71,
-        "ps_z": -1.33,
-        "pb_z": -0.39,
-        "composite_z": -0.39,
-        "weeks": 192
+        "pe_z": 1.36,
+        "ps_z": null,
+        "pb_z": -0.54,
+        "composite_z": 0.41,
+        "weeks": 193
       },
       "ladder": {
         "rungs": [
           {
-            "price": 129.37,
+            "price": 70.77,
             "pct_vs_ma": 0.0,
             "weight": 25
           },
           {
-            "price": 120.5,
-            "pct_vs_ma": -6.9,
+            "price": 55.46,
+            "pct_vs_ma": -21.6,
             "weight": 35
           },
           {
-            "price": 112.42,
-            "pct_vs_ma": -13.1,
-            "weight": 40
-          }
-        ],
-        "basis": "p50/p10"
-      }
-    },
-    "PYPL": {
-      "f_score": 9,
-      "f_max": 9,
-      "checks": {
-        "roa": true,
-        "cfo": true,
-        "d_roa": true,
-        "accruals": true,
-        "d_lev": true,
-        "d_liq": true,
-        "shares": true,
-        "d_margin": true,
-        "d_turn": true
-      },
-      "valuation": {
-        "pe_z": -1.13,
-        "ps_z": -1.11,
-        "pb_z": -0.92,
-        "composite_z": -1.11,
-        "weeks": 192
-      },
-      "ladder": {
-        "rungs": [
-          {
-            "price": 63.34,
-            "pct_vs_ma": 0.0,
-            "weight": 25
-          },
-          {
-            "price": 43.7,
-            "pct_vs_ma": -31.0,
-            "weight": 35
-          },
-          {
-            "price": 41.17,
+            "price": 46.0,
             "pct_vs_ma": -35.0,
             "weight": 40
           }
@@ -1899,93 +2025,51 @@
         "basis": "p50/p10"
       }
     },
-    "SWKS": {
+    "SLB": {
+      "f_score": 4,
+      "f_max": 7,
+      "checks": {
+        "roa": true,
+        "cfo": true,
+        "d_roa": false,
+        "accruals": true,
+        "d_lev": true,
+        "d_liq": false,
+        "shares": false,
+        "d_margin": null,
+        "d_turn": null
+      },
+      "valuation": {
+        "pe_z": 0.64,
+        "ps_z": null,
+        "pb_z": -0.87,
+        "composite_z": -0.11,
+        "weeks": 193
+      },
+      "ladder": {
+        "rungs": [
+          {
+            "price": 44.07,
+            "pct_vs_ma": 0.0,
+            "weight": 25
+          },
+          {
+            "price": 36.27,
+            "pct_vs_ma": -17.7,
+            "weight": 35
+          },
+          {
+            "price": 28.65,
+            "pct_vs_ma": -35.0,
+            "weight": 40
+          }
+        ],
+        "basis": "p50/p10"
+      }
+    },
+    "ADM": {
       "f_score": 5,
-      "f_max": 9,
-      "checks": {
-        "roa": true,
-        "cfo": true,
-        "d_roa": false,
-        "accruals": true,
-        "d_lev": false,
-        "d_liq": true,
-        "shares": true,
-        "d_margin": false,
-        "d_turn": false
-      },
-      "valuation": {
-        "pe_z": 2.01,
-        "ps_z": 0.55,
-        "pb_z": 0.32,
-        "composite_z": 0.55,
-        "weeks": 153
-      },
-      "ladder": {
-        "rungs": [
-          {
-            "price": 81.15,
-            "pct_vs_ma": 0.0,
-            "weight": 25
-          },
-          {
-            "price": 65.63,
-            "pct_vs_ma": -19.1,
-            "weight": 35
-          },
-          {
-            "price": 54.83,
-            "pct_vs_ma": -32.4,
-            "weight": 40
-          }
-        ],
-        "basis": "p50/p10"
-      }
-    },
-    "AON": {
-      "f_score": 8,
-      "f_max": 9,
-      "checks": {
-        "roa": true,
-        "cfo": true,
-        "d_roa": true,
-        "accruals": false,
-        "d_lev": true,
-        "d_liq": true,
-        "shares": true,
-        "d_margin": true,
-        "d_turn": true
-      },
-      "valuation": {
-        "pe_z": -1.55,
-        "ps_z": -1.26,
-        "pb_z": null,
-        "composite_z": -1.41,
-        "weeks": 192
-      },
-      "ladder": {
-        "rungs": [
-          {
-            "price": 330.91,
-            "pct_vs_ma": 0.0,
-            "weight": 25
-          },
-          {
-            "price": 317.67,
-            "pct_vs_ma": -4.0,
-            "weight": 35
-          },
-          {
-            "price": 277.87,
-            "pct_vs_ma": -16.0,
-            "weight": 40
-          }
-        ],
-        "basis": "p50/p10"
-      }
-    },
-    "CDNS": {
-      "f_score": 7,
-      "f_max": 9,
+      "f_max": 7,
       "checks": {
         "roa": true,
         "cfo": true,
@@ -1994,199 +2078,115 @@
         "d_lev": true,
         "d_liq": false,
         "shares": true,
-        "d_margin": true,
-        "d_turn": true
+        "d_margin": null,
+        "d_turn": null
       },
       "valuation": {
-        "pe_z": -0.91,
-        "ps_z": -1.79,
-        "pb_z": -1.65,
-        "composite_z": -1.65,
-        "weeks": 192
+        "pe_z": 1.29,
+        "ps_z": null,
+        "pb_z": -0.1,
+        "composite_z": 0.59,
+        "weeks": 193
       },
       "ladder": {
         "rungs": [
           {
-            "price": 289.45,
+            "price": 61.67,
             "pct_vs_ma": 0.0,
             "weight": 25
           },
           {
-            "price": 260.5,
-            "pct_vs_ma": -10.0,
+            "price": 53.62,
+            "pct_vs_ma": -13.0,
             "weight": 35
           },
           {
-            "price": 231.56,
-            "pct_vs_ma": -20.0,
-            "weight": 40
-          }
-        ],
-        "basis": "fallback"
-      }
-    },
-    "PAYX": {
-      "f_score": 7,
-      "f_max": 9,
-      "checks": {
-        "roa": true,
-        "cfo": true,
-        "d_roa": true,
-        "accruals": true,
-        "d_lev": false,
-        "d_liq": false,
-        "shares": true,
-        "d_margin": true,
-        "d_turn": true
-      },
-      "valuation": {
-        "pe_z": -0.61,
-        "ps_z": -1.2,
-        "pb_z": 0.01,
-        "composite_z": -0.61,
-        "weeks": 170
-      },
-      "ladder": {
-        "rungs": [
-          {
-            "price": 113.76,
-            "pct_vs_ma": 0.0,
-            "weight": 25
-          },
-          {
-            "price": 99.52,
-            "pct_vs_ma": -12.5,
-            "weight": 35
-          },
-          {
-            "price": 89.14,
-            "pct_vs_ma": -21.6,
+            "price": 44.66,
+            "pct_vs_ma": -27.6,
             "weight": 40
           }
         ],
         "basis": "p50/p10"
       }
     },
-    "TXT": {
-      "f_score": 7,
-      "f_max": 9,
+    "DVN": {
+      "f_score": 5,
+      "f_max": 7,
       "checks": {
         "roa": true,
         "cfo": true,
-        "d_roa": true,
+        "d_roa": false,
+        "accruals": true,
+        "d_lev": true,
+        "d_liq": false,
+        "shares": true,
+        "d_margin": null,
+        "d_turn": null
+      },
+      "valuation": {
+        "pe_z": 1.06,
+        "ps_z": null,
+        "pb_z": -0.89,
+        "composite_z": 0.09,
+        "weeks": 193
+      },
+      "ladder": {
+        "rungs": [
+          {
+            "price": 40.58,
+            "pct_vs_ma": 0.0,
+            "weight": 25
+          },
+          {
+            "price": 31.84,
+            "pct_vs_ma": -21.5,
+            "weight": 35
+          },
+          {
+            "price": 26.38,
+            "pct_vs_ma": -35.0,
+            "weight": 40
+          }
+        ],
+        "basis": "p50/p10"
+      }
+    },
+    "CNC": {
+      "f_score": 3,
+      "f_max": 7,
+      "checks": {
+        "roa": false,
+        "cfo": true,
+        "d_roa": false,
         "accruals": true,
         "d_lev": false,
-        "d_liq": true,
+        "d_liq": false,
         "shares": true,
-        "d_margin": false,
-        "d_turn": true
+        "d_margin": null,
+        "d_turn": null
       },
       "valuation": {
         "pe_z": -1.07,
-        "ps_z": -1.21,
-        "pb_z": -1.25,
-        "composite_z": -1.21,
-        "weeks": 192
+        "ps_z": null,
+        "pb_z": 0.5,
+        "composite_z": -0.29,
+        "weeks": 193
       },
       "ladder": {
         "rungs": [
           {
-            "price": 81.37,
+            "price": 60.39,
             "pct_vs_ma": 0.0,
             "weight": 25
           },
           {
-            "price": 77.68,
-            "pct_vs_ma": -4.5,
+            "price": 49.74,
+            "pct_vs_ma": -17.6,
             "weight": 35
           },
           {
-            "price": 60.07,
-            "pct_vs_ma": -26.2,
-            "weight": 40
-          }
-        ],
-        "basis": "p50/p10"
-      }
-    },
-    "UHS": {
-      "f_score": 8,
-      "f_max": 9,
-      "checks": {
-        "roa": true,
-        "cfo": true,
-        "d_roa": true,
-        "accruals": true,
-        "d_lev": true,
-        "d_liq": false,
-        "shares": true,
-        "d_margin": true,
-        "d_turn": true
-      },
-      "valuation": {
-        "pe_z": -1.41,
-        "ps_z": -1.14,
-        "pb_z": -1.04,
-        "composite_z": -1.14,
-        "weeks": 192
-      },
-      "ladder": {
-        "rungs": [
-          {
-            "price": 173.67,
-            "pct_vs_ma": 0.0,
-            "weight": 25
-          },
-          {
-            "price": 160.48,
-            "pct_vs_ma": -7.6,
-            "weight": 35
-          },
-          {
-            "price": 135.24,
-            "pct_vs_ma": -22.1,
-            "weight": 40
-          }
-        ],
-        "basis": "p50/p10"
-      }
-    },
-    "ROP": {
-      "f_score": 6,
-      "f_max": 9,
-      "checks": {
-        "roa": true,
-        "cfo": true,
-        "d_roa": false,
-        "accruals": true,
-        "d_lev": false,
-        "d_liq": true,
-        "shares": true,
-        "d_margin": false,
-        "d_turn": true
-      },
-      "valuation": {
-        "pe_z": 0.48,
-        "ps_z": -0.78,
-        "pb_z": -0.47,
-        "composite_z": -0.47,
-        "weeks": 192
-      },
-      "ladder": {
-        "rungs": [
-          {
-            "price": 478.39,
-            "pct_vs_ma": 0.0,
-            "weight": 25
-          },
-          {
-            "price": 389.69,
-            "pct_vs_ma": -18.5,
-            "weight": 35
-          },
-          {
-            "price": 331.07,
-            "pct_vs_ma": -30.8,
+            "price": 39.26,
+            "pct_vs_ma": -35.0,
             "weight": 40
           }
         ],
@@ -2195,7 +2195,7 @@
     },
     "ZBH": {
       "f_score": 5,
-      "f_max": 9,
+      "f_max": 7,
       "checks": {
         "roa": true,
         "cfo": true,
@@ -2204,30 +2204,30 @@
         "d_lev": false,
         "d_liq": true,
         "shares": true,
-        "d_margin": false,
-        "d_turn": false
+        "d_margin": null,
+        "d_turn": null
       },
       "valuation": {
-        "pe_z": -0.4,
-        "ps_z": -0.49,
-        "pb_z": -0.17,
-        "composite_z": -0.4,
-        "weeks": 192
+        "pe_z": -0.42,
+        "ps_z": null,
+        "pb_z": -0.3,
+        "composite_z": -0.36,
+        "weeks": 193
       },
       "ladder": {
         "rungs": [
           {
-            "price": 105.86,
+            "price": 105.78,
             "pct_vs_ma": 0.0,
             "weight": 25
           },
           {
-            "price": 93.63,
+            "price": 93.55,
             "pct_vs_ma": -11.6,
             "weight": 35
           },
           {
-            "price": 85.57,
+            "price": 85.5,
             "pct_vs_ma": -19.2,
             "weight": 40
           }
@@ -2235,9 +2235,93 @@
         "basis": "p50/p10"
       }
     },
-    "AMT": {
-      "f_score": 7,
-      "f_max": 9,
+    "SRE": {
+      "f_score": 6,
+      "f_max": 7,
+      "checks": {
+        "roa": true,
+        "cfo": true,
+        "d_roa": false,
+        "accruals": true,
+        "d_lev": true,
+        "d_liq": true,
+        "shares": true,
+        "d_margin": null,
+        "d_turn": null
+      },
+      "valuation": {
+        "pe_z": 0.21,
+        "ps_z": null,
+        "pb_z": -0.77,
+        "composite_z": -0.28,
+        "weeks": 193
+      },
+      "ladder": {
+        "rungs": [
+          {
+            "price": 75.68,
+            "pct_vs_ma": 0.0,
+            "weight": 25
+          },
+          {
+            "price": 68.11,
+            "pct_vs_ma": -10.0,
+            "weight": 35
+          },
+          {
+            "price": 60.54,
+            "pct_vs_ma": -20.0,
+            "weight": 40
+          }
+        ],
+        "basis": "fallback"
+      }
+    },
+    "NRG": {
+      "f_score": 5,
+      "f_max": 7,
+      "checks": {
+        "roa": true,
+        "cfo": true,
+        "d_roa": false,
+        "accruals": true,
+        "d_lev": false,
+        "d_liq": true,
+        "shares": true,
+        "d_margin": null,
+        "d_turn": null
+      },
+      "valuation": {
+        "pe_z": 0.18,
+        "ps_z": null,
+        "pb_z": 0.6,
+        "composite_z": 0.39,
+        "weeks": 193
+      },
+      "ladder": {
+        "rungs": [
+          {
+            "price": 95.44,
+            "pct_vs_ma": 0.0,
+            "weight": 25
+          },
+          {
+            "price": 91.62,
+            "pct_vs_ma": -4.0,
+            "weight": 35
+          },
+          {
+            "price": 85.85,
+            "pct_vs_ma": -10.1,
+            "weight": 40
+          }
+        ],
+        "basis": "p50/p10"
+      }
+    },
+    "UDR": {
+      "f_score": 6,
+      "f_max": 7,
       "checks": {
         "roa": true,
         "cfo": true,
@@ -2246,15 +2330,729 @@
         "d_lev": true,
         "d_liq": false,
         "shares": true,
-        "d_margin": false,
-        "d_turn": true
+        "d_margin": null,
+        "d_turn": null
       },
       "valuation": {
-        "pe_z": -1.01,
-        "ps_z": -0.27,
-        "pb_z": 0.66,
-        "composite_z": -0.27,
-        "weeks": 192
+        "pe_z": -1.04,
+        "ps_z": null,
+        "pb_z": 1.07,
+        "composite_z": 0.02,
+        "weeks": 193
+      },
+      "ladder": {
+        "rungs": [
+          {
+            "price": 36.02,
+            "pct_vs_ma": 0.0,
+            "weight": 25
+          },
+          {
+            "price": 33.68,
+            "pct_vs_ma": -6.5,
+            "weight": 35
+          },
+          {
+            "price": 31.42,
+            "pct_vs_ma": -12.8,
+            "weight": 40
+          }
+        ],
+        "basis": "p50/p10"
+      }
+    },
+    "ARES": {
+      "f_score": 4,
+      "f_max": 7,
+      "checks": {
+        "roa": true,
+        "cfo": true,
+        "d_roa": false,
+        "accruals": true,
+        "d_lev": true,
+        "d_liq": false,
+        "shares": false,
+        "d_margin": null,
+        "d_turn": null
+      },
+      "valuation": {
+        "pe_z": -0.75,
+        "ps_z": null,
+        "pb_z": -1.11,
+        "composite_z": -0.93,
+        "weeks": 193
+      },
+      "ladder": {
+        "rungs": [
+          {
+            "price": 127.82,
+            "pct_vs_ma": 0.0,
+            "weight": 25
+          },
+          {
+            "price": 120.11,
+            "pct_vs_ma": -6.0,
+            "weight": 35
+          },
+          {
+            "price": 109.87,
+            "pct_vs_ma": -14.0,
+            "weight": 40
+          }
+        ],
+        "basis": "p50/p10"
+      }
+    },
+    "AMCR": {
+      "f_score": 6,
+      "f_max": 7,
+      "checks": {
+        "roa": true,
+        "cfo": true,
+        "d_roa": true,
+        "accruals": true,
+        "d_lev": false,
+        "d_liq": true,
+        "shares": true,
+        "d_margin": null,
+        "d_turn": null
+      },
+      "valuation": {
+        "pe_z": 3.1,
+        "ps_z": null,
+        "pb_z": 3.25,
+        "composite_z": 3.17,
+        "weeks": 167
+      },
+      "ladder": {
+        "rungs": [
+          {
+            "price": 42.0,
+            "pct_vs_ma": 0.0,
+            "weight": 25
+          },
+          {
+            "price": 39.21,
+            "pct_vs_ma": -6.6,
+            "weight": 35
+          },
+          {
+            "price": 36.3,
+            "pct_vs_ma": -13.6,
+            "weight": 40
+          }
+        ],
+        "basis": "p50/p10"
+      }
+    },
+    "NVDA": {
+      "f_score": 4,
+      "f_max": 7,
+      "checks": {
+        "roa": true,
+        "cfo": true,
+        "d_roa": false,
+        "accruals": false,
+        "d_lev": true,
+        "d_liq": false,
+        "shares": true,
+        "d_margin": null,
+        "d_turn": null
+      },
+      "valuation": {
+        "pe_z": -0.83,
+        "ps_z": null,
+        "pb_z": -1.11,
+        "composite_z": -0.97,
+        "weeks": 189
+      },
+      "ladder": {
+        "rungs": [
+          {
+            "price": 125.44,
+            "pct_vs_ma": 0.0,
+            "weight": 25
+          },
+          {
+            "price": 112.9,
+            "pct_vs_ma": -10.0,
+            "weight": 35
+          },
+          {
+            "price": 100.36,
+            "pct_vs_ma": -20.0,
+            "weight": 40
+          }
+        ],
+        "basis": "fallback"
+      }
+    },
+    "AVY": {
+      "f_score": 5,
+      "f_max": 7,
+      "checks": {
+        "roa": true,
+        "cfo": true,
+        "d_roa": false,
+        "accruals": true,
+        "d_lev": false,
+        "d_liq": true,
+        "shares": true,
+        "d_margin": null,
+        "d_turn": null
+      },
+      "valuation": {
+        "pe_z": -0.36,
+        "ps_z": null,
+        "pb_z": -0.42,
+        "composite_z": -0.39,
+        "weeks": 193
+      },
+      "ladder": {
+        "rungs": [
+          {
+            "price": 178.3,
+            "pct_vs_ma": 0.0,
+            "weight": 25
+          },
+          {
+            "price": 168.76,
+            "pct_vs_ma": -5.3,
+            "weight": 35
+          },
+          {
+            "price": 158.11,
+            "pct_vs_ma": -11.3,
+            "weight": 40
+          }
+        ],
+        "basis": "p50/p10"
+      }
+    },
+    "DHR": {
+      "f_score": 5,
+      "f_max": 7,
+      "checks": {
+        "roa": true,
+        "cfo": true,
+        "d_roa": false,
+        "accruals": true,
+        "d_lev": false,
+        "d_liq": true,
+        "shares": true,
+        "d_margin": null,
+        "d_turn": null
+      },
+      "valuation": {
+        "pe_z": 1.34,
+        "ps_z": null,
+        "pb_z": -0.48,
+        "composite_z": 0.43,
+        "weeks": 193
+      },
+      "ladder": {
+        "rungs": [
+          {
+            "price": 218.16,
+            "pct_vs_ma": 0.0,
+            "weight": 25
+          },
+          {
+            "price": 193.79,
+            "pct_vs_ma": -11.2,
+            "weight": 35
+          },
+          {
+            "price": 174.85,
+            "pct_vs_ma": -19.9,
+            "weight": 40
+          }
+        ],
+        "basis": "p50/p10"
+      }
+    },
+    "CEG": {
+      "f_score": 5,
+      "f_max": 7,
+      "checks": {
+        "roa": true,
+        "cfo": true,
+        "d_roa": false,
+        "accruals": true,
+        "d_lev": true,
+        "d_liq": false,
+        "shares": true,
+        "d_margin": null,
+        "d_turn": null
+      },
+      "valuation": {
+        "pe_z": -0.51,
+        "ps_z": null,
+        "pb_z": -0.48,
+        "composite_z": -0.49,
+        "weeks": 193
+      },
+      "ladder": {
+        "rungs": [
+          {
+            "price": 221.41,
+            "pct_vs_ma": 0.0,
+            "weight": 25
+          },
+          {
+            "price": 199.27,
+            "pct_vs_ma": -10.0,
+            "weight": 35
+          },
+          {
+            "price": 177.13,
+            "pct_vs_ma": -20.0,
+            "weight": 40
+          }
+        ],
+        "basis": "fallback"
+      }
+    },
+    "UHS": {
+      "f_score": 6,
+      "f_max": 7,
+      "checks": {
+        "roa": true,
+        "cfo": true,
+        "d_roa": true,
+        "accruals": true,
+        "d_lev": true,
+        "d_liq": false,
+        "shares": true,
+        "d_margin": null,
+        "d_turn": null
+      },
+      "valuation": {
+        "pe_z": -1.4,
+        "ps_z": null,
+        "pb_z": -1.03,
+        "composite_z": -1.21,
+        "weeks": 193
+      },
+      "ladder": {
+        "rungs": [
+          {
+            "price": 173.84,
+            "pct_vs_ma": 0.0,
+            "weight": 25
+          },
+          {
+            "price": 160.78,
+            "pct_vs_ma": -7.5,
+            "weight": 35
+          },
+          {
+            "price": 135.11,
+            "pct_vs_ma": -22.3,
+            "weight": 40
+          }
+        ],
+        "basis": "p50/p10"
+      }
+    },
+    "PEG": {
+      "f_score": 6,
+      "f_max": 7,
+      "checks": {
+        "roa": true,
+        "cfo": true,
+        "d_roa": true,
+        "accruals": true,
+        "d_lev": false,
+        "d_liq": true,
+        "shares": true,
+        "d_margin": null,
+        "d_turn": null
+      },
+      "valuation": {
+        "pe_z": -0.73,
+        "ps_z": null,
+        "pb_z": -0.76,
+        "composite_z": -0.74,
+        "weeks": 193
+      },
+      "ladder": {
+        "rungs": [
+          {
+            "price": 70.05,
+            "pct_vs_ma": 0.0,
+            "weight": 25
+          },
+          {
+            "price": 63.05,
+            "pct_vs_ma": -10.0,
+            "weight": 35
+          },
+          {
+            "price": 56.04,
+            "pct_vs_ma": -20.0,
+            "weight": 40
+          }
+        ],
+        "basis": "fallback"
+      }
+    },
+    "LOW": {
+      "f_score": 5,
+      "f_max": 7,
+      "checks": {
+        "roa": true,
+        "cfo": true,
+        "d_roa": false,
+        "accruals": true,
+        "d_lev": true,
+        "d_liq": false,
+        "shares": true,
+        "d_margin": null,
+        "d_turn": null
+      },
+      "valuation": {
+        "pe_z": 0.48,
+        "ps_z": null,
+        "pb_z": null,
+        "composite_z": 0.48,
+        "weeks": 189
+      },
+      "ladder": {
+        "rungs": [
+          {
+            "price": 221.75,
+            "pct_vs_ma": 0.0,
+            "weight": 25
+          },
+          {
+            "price": 208.55,
+            "pct_vs_ma": -6.0,
+            "weight": 35
+          },
+          {
+            "price": 189.8,
+            "pct_vs_ma": -14.4,
+            "weight": 40
+          }
+        ],
+        "basis": "p50/p10"
+      }
+    },
+    "DHI": {
+      "f_score": 4,
+      "f_max": 7,
+      "checks": {
+        "roa": true,
+        "cfo": true,
+        "d_roa": false,
+        "accruals": true,
+        "d_lev": false,
+        "d_liq": false,
+        "shares": true,
+        "d_margin": null,
+        "d_turn": null
+      },
+      "valuation": {
+        "pe_z": 0.64,
+        "ps_z": null,
+        "pb_z": -0.67,
+        "composite_z": -0.02,
+        "weeks": 154
+      },
+      "ladder": {
+        "rungs": [
+          {
+            "price": 139.03,
+            "pct_vs_ma": 0.0,
+            "weight": 25
+          },
+          {
+            "price": 125.12,
+            "pct_vs_ma": -10.0,
+            "weight": 35
+          },
+          {
+            "price": 111.22,
+            "pct_vs_ma": -20.0,
+            "weight": 40
+          }
+        ],
+        "basis": "fallback"
+      }
+    },
+    "MCD": {
+      "f_score": 5,
+      "f_max": 7,
+      "checks": {
+        "roa": true,
+        "cfo": true,
+        "d_roa": false,
+        "accruals": true,
+        "d_lev": true,
+        "d_liq": false,
+        "shares": true,
+        "d_margin": null,
+        "d_turn": null
+      },
+      "valuation": {
+        "pe_z": -0.62,
+        "ps_z": null,
+        "pb_z": null,
+        "composite_z": -0.62,
+        "weeks": 193
+      },
+      "ladder": {
+        "rungs": [
+          {
+            "price": 274.41,
+            "pct_vs_ma": 0.0,
+            "weight": 25
+          },
+          {
+            "price": 263.03,
+            "pct_vs_ma": -4.1,
+            "weight": 35
+          },
+          {
+            "price": 235.69,
+            "pct_vs_ma": -14.1,
+            "weight": 40
+          }
+        ],
+        "basis": "p50/p10"
+      }
+    },
+    "PPG": {
+      "f_score": 6,
+      "f_max": 7,
+      "checks": {
+        "roa": true,
+        "cfo": true,
+        "d_roa": true,
+        "accruals": true,
+        "d_lev": false,
+        "d_liq": true,
+        "shares": true,
+        "d_margin": null,
+        "d_turn": null
+      },
+      "valuation": {
+        "pe_z": -1.17,
+        "ps_z": null,
+        "pb_z": -0.65,
+        "composite_z": -0.91,
+        "weeks": 193
+      },
+      "ladder": {
+        "rungs": [
+          {
+            "price": 116.52,
+            "pct_vs_ma": 0.0,
+            "weight": 25
+          },
+          {
+            "price": 106.89,
+            "pct_vs_ma": -8.3,
+            "weight": 35
+          },
+          {
+            "price": 97.87,
+            "pct_vs_ma": -16.0,
+            "weight": 40
+          }
+        ],
+        "basis": "p50/p10"
+      }
+    },
+    "CDNS": {
+      "f_score": 5,
+      "f_max": 7,
+      "checks": {
+        "roa": true,
+        "cfo": true,
+        "d_roa": false,
+        "accruals": true,
+        "d_lev": true,
+        "d_liq": false,
+        "shares": true,
+        "d_margin": null,
+        "d_turn": null
+      },
+      "valuation": {
+        "pe_z": -0.69,
+        "ps_z": null,
+        "pb_z": -1.54,
+        "composite_z": -1.11,
+        "weeks": 193
+      },
+      "ladder": {
+        "rungs": [
+          {
+            "price": 290.03,
+            "pct_vs_ma": 0.0,
+            "weight": 25
+          },
+          {
+            "price": 261.03,
+            "pct_vs_ma": -10.0,
+            "weight": 35
+          },
+          {
+            "price": 232.02,
+            "pct_vs_ma": -20.0,
+            "weight": 40
+          }
+        ],
+        "basis": "fallback"
+      }
+    },
+    "MDLZ": {
+      "f_score": 4,
+      "f_max": 7,
+      "checks": {
+        "roa": true,
+        "cfo": true,
+        "d_roa": false,
+        "accruals": true,
+        "d_lev": false,
+        "d_liq": false,
+        "shares": true,
+        "d_margin": null,
+        "d_turn": null
+      },
+      "valuation": {
+        "pe_z": 1.22,
+        "ps_z": null,
+        "pb_z": 0.57,
+        "composite_z": 0.9,
+        "weeks": 193
+      },
+      "ladder": {
+        "rungs": [
+          {
+            "price": 62.16,
+            "pct_vs_ma": 0.0,
+            "weight": 25
+          },
+          {
+            "price": 59.44,
+            "pct_vs_ma": -4.4,
+            "weight": 35
+          },
+          {
+            "price": 55.02,
+            "pct_vs_ma": -11.5,
+            "weight": 40
+          }
+        ],
+        "basis": "p50/p10"
+      }
+    },
+    "QCOM": {
+      "f_score": 5,
+      "f_max": 7,
+      "checks": {
+        "roa": true,
+        "cfo": true,
+        "d_roa": true,
+        "accruals": false,
+        "d_lev": true,
+        "d_liq": false,
+        "shares": true,
+        "d_margin": null,
+        "d_turn": null
+      },
+      "valuation": {
+        "pe_z": 0.75,
+        "ps_z": null,
+        "pb_z": 0.07,
+        "composite_z": 0.41,
+        "weeks": 154
+      },
+      "ladder": {
+        "rungs": [
+          {
+            "price": 149.58,
+            "pct_vs_ma": 0.0,
+            "weight": 25
+          },
+          {
+            "price": 140.6,
+            "pct_vs_ma": -6.0,
+            "weight": 35
+          },
+          {
+            "price": 133.89,
+            "pct_vs_ma": -10.5,
+            "weight": 40
+          }
+        ],
+        "basis": "p50/p10"
+      }
+    },
+    "HD": {
+      "f_score": 5,
+      "f_max": 7,
+      "checks": {
+        "roa": true,
+        "cfo": true,
+        "d_roa": false,
+        "accruals": true,
+        "d_lev": true,
+        "d_liq": false,
+        "shares": true,
+        "d_margin": null,
+        "d_turn": null
+      },
+      "valuation": {
+        "pe_z": 0.79,
+        "ps_z": null,
+        "pb_z": -1.12,
+        "composite_z": -0.17,
+        "weeks": 189
+      },
+      "ladder": {
+        "rungs": [
+          {
+            "price": 332.36,
+            "pct_vs_ma": 0.0,
+            "weight": 25
+          },
+          {
+            "price": 318.95,
+            "pct_vs_ma": -4.0,
+            "weight": 35
+          },
+          {
+            "price": 293.65,
+            "pct_vs_ma": -11.6,
+            "weight": 40
+          }
+        ],
+        "basis": "p50/p10"
+      }
+    },
+    "AMT": {
+      "f_score": 6,
+      "f_max": 7,
+      "checks": {
+        "roa": true,
+        "cfo": true,
+        "d_roa": true,
+        "accruals": true,
+        "d_lev": true,
+        "d_liq": false,
+        "shares": true,
+        "d_margin": null,
+        "d_turn": null
+      },
+      "valuation": {
+        "pe_z": -0.98,
+        "ps_z": null,
+        "pb_z": 0.7,
+        "composite_z": -0.14,
+        "weeks": 193
       },
       "ladder": {
         "rungs": [
@@ -2277,335 +3075,41 @@
         "basis": "p50/p10"
       }
     },
-    "OXY": {
+    "NWSA": {
       "f_score": 4,
-      "f_max": 9,
-      "checks": {
-        "roa": true,
-        "cfo": true,
-        "d_roa": false,
-        "accruals": true,
-        "d_lev": true,
-        "d_liq": false,
-        "shares": false,
-        "d_margin": false,
-        "d_turn": false
-      },
-      "valuation": {
-        "pe_z": 1.62,
-        "ps_z": 1.3,
-        "pb_z": -0.04,
-        "composite_z": 1.3,
-        "weeks": 192
-      },
-      "ladder": {
-        "rungs": [
-          {
-            "price": 52.7,
-            "pct_vs_ma": 0.0,
-            "weight": 25
-          },
-          {
-            "price": 40.52,
-            "pct_vs_ma": -23.1,
-            "weight": 35
-          },
-          {
-            "price": 34.25,
-            "pct_vs_ma": -35.0,
-            "weight": 40
-          }
-        ],
-        "basis": "p50/p10"
-      }
-    },
-    "HAL": {
-      "f_score": 4,
-      "f_max": 9,
-      "checks": {
-        "roa": true,
-        "cfo": true,
-        "d_roa": false,
-        "accruals": true,
-        "d_lev": false,
-        "d_liq": false,
-        "shares": true,
-        "d_margin": false,
-        "d_turn": false
-      },
-      "valuation": {
-        "pe_z": 1.0,
-        "ps_z": -0.11,
-        "pb_z": -0.47,
-        "composite_z": -0.11,
-        "weeks": 192
-      },
-      "ladder": {
-        "rungs": [
-          {
-            "price": 30.56,
-            "pct_vs_ma": 0.0,
-            "weight": 25
-          },
-          {
-            "price": 24.25,
-            "pct_vs_ma": -20.7,
-            "weight": 35
-          },
-          {
-            "price": 19.86,
-            "pct_vs_ma": -35.0,
-            "weight": 40
-          }
-        ],
-        "basis": "p50/p10"
-      }
-    },
-    "UDR": {
-      "f_score": 8,
-      "f_max": 9,
-      "checks": {
-        "roa": true,
-        "cfo": true,
-        "d_roa": true,
-        "accruals": true,
-        "d_lev": true,
-        "d_liq": false,
-        "shares": true,
-        "d_margin": true,
-        "d_turn": true
-      },
-      "valuation": {
-        "pe_z": -1.03,
-        "ps_z": -0.26,
-        "pb_z": 1.28,
-        "composite_z": -0.26,
-        "weeks": 192
-      },
-      "ladder": {
-        "rungs": [
-          {
-            "price": 36.03,
-            "pct_vs_ma": 0.0,
-            "weight": 25
-          },
-          {
-            "price": 33.68,
-            "pct_vs_ma": -6.5,
-            "weight": 35
-          },
-          {
-            "price": 31.43,
-            "pct_vs_ma": -12.8,
-            "weight": 40
-          }
-        ],
-        "basis": "p50/p10"
-      }
-    },
-    "MCD": {
-      "f_score": 6,
-      "f_max": 9,
-      "checks": {
-        "roa": true,
-        "cfo": true,
-        "d_roa": false,
-        "accruals": true,
-        "d_lev": true,
-        "d_liq": false,
-        "shares": true,
-        "d_margin": true,
-        "d_turn": false
-      },
-      "valuation": {
-        "pe_z": -0.6,
-        "ps_z": -0.56,
-        "pb_z": null,
-        "composite_z": -0.58,
-        "weeks": 192
-      },
-      "ladder": {
-        "rungs": [
-          {
-            "price": 274.19,
-            "pct_vs_ma": 0.0,
-            "weight": 25
-          },
-          {
-            "price": 262.81,
-            "pct_vs_ma": -4.1,
-            "weight": 35
-          },
-          {
-            "price": 235.5,
-            "pct_vs_ma": -14.1,
-            "weight": 40
-          }
-        ],
-        "basis": "p50/p10"
-      }
-    },
-    "HBAN": {
-      "f_score": 5,
       "f_max": 7,
       "checks": {
         "roa": true,
         "cfo": true,
-        "d_roa": true,
-        "accruals": true,
-        "d_lev": true,
-        "d_liq": null,
-        "shares": false,
-        "d_margin": null,
-        "d_turn": false
-      },
-      "valuation": {
-        "pe_z": 0.09,
-        "ps_z": 0.08,
-        "pb_z": -0.6,
-        "composite_z": 0.08,
-        "weeks": 192
-      },
-      "ladder": {
-        "rungs": [
-          {
-            "price": 13.73,
-            "pct_vs_ma": 0.0,
-            "weight": 25
-          },
-          {
-            "price": 12.34,
-            "pct_vs_ma": -10.1,
-            "weight": 35
-          },
-          {
-            "price": 11.12,
-            "pct_vs_ma": -19.0,
-            "weight": 40
-          }
-        ],
-        "basis": "p50/p10"
-      }
-    },
-    "AVY": {
-      "f_score": 5,
-      "f_max": 9,
-      "checks": {
-        "roa": true,
-        "cfo": true,
-        "d_roa": false,
-        "accruals": true,
-        "d_lev": false,
-        "d_liq": true,
-        "shares": true,
-        "d_margin": false,
-        "d_turn": false
-      },
-      "valuation": {
-        "pe_z": -0.27,
-        "ps_z": -0.08,
-        "pb_z": -0.23,
-        "composite_z": -0.23,
-        "weeks": 192
-      },
-      "ladder": {
-        "rungs": [
-          {
-            "price": 178.23,
-            "pct_vs_ma": 0.0,
-            "weight": 25
-          },
-          {
-            "price": 168.7,
-            "pct_vs_ma": -5.3,
-            "weight": 35
-          },
-          {
-            "price": 158.05,
-            "pct_vs_ma": -11.3,
-            "weight": 40
-          }
-        ],
-        "basis": "p50/p10"
-      }
-    },
-    "BXP": {
-      "f_score": 6,
-      "f_max": 9,
-      "checks": {
-        "roa": true,
-        "cfo": true,
-        "d_roa": true,
-        "accruals": true,
-        "d_lev": false,
-        "d_liq": false,
-        "shares": true,
-        "d_margin": false,
-        "d_turn": true
-      },
-      "valuation": {
-        "pe_z": -0.6,
-        "ps_z": -0.05,
-        "pb_z": 0.82,
-        "composite_z": -0.05,
-        "weeks": 192
-      },
-      "ladder": {
-        "rungs": [
-          {
-            "price": 59.92,
-            "pct_vs_ma": 0.0,
-            "weight": 25
-          },
-          {
-            "price": 49.49,
-            "pct_vs_ma": -17.4,
-            "weight": 35
-          },
-          {
-            "price": 38.95,
-            "pct_vs_ma": -35.0,
-            "weight": 40
-          }
-        ],
-        "basis": "p50/p10"
-      }
-    },
-    "NWSA": {
-      "f_score": 5,
-      "f_max": 8,
-      "checks": {
-        "roa": true,
-        "cfo": true,
         "d_roa": false,
         "accruals": true,
         "d_lev": false,
         "d_liq": false,
         "shares": true,
         "d_margin": null,
-        "d_turn": true
+        "d_turn": null
       },
       "valuation": {
         "pe_z": -0.86,
-        "ps_z": -1.5,
-        "pb_z": -0.76,
-        "composite_z": -0.86,
-        "weeks": 166
+        "ps_z": null,
+        "pb_z": -0.79,
+        "composite_z": -0.82,
+        "weeks": 167
       },
       "ladder": {
         "rungs": [
           {
-            "price": 24.99,
+            "price": 25.03,
             "pct_vs_ma": 0.0,
             "weight": 25
           },
           {
-            "price": 23.82,
+            "price": 23.86,
             "pct_vs_ma": -4.7,
             "weight": 35
           },
           {
-            "price": 22.82,
+            "price": 22.85,
             "pct_vs_ma": -8.7,
             "weight": 40
           }
@@ -2613,555 +3117,9 @@
         "basis": "p50/p10"
       }
     },
-    "SW": {
-      "f_score": 7,
-      "f_max": 9,
-      "checks": {
-        "roa": true,
-        "cfo": true,
-        "d_roa": true,
-        "accruals": true,
-        "d_lev": false,
-        "d_liq": true,
-        "shares": true,
-        "d_margin": false,
-        "d_turn": true
-      },
-      "valuation": {
-        "pe_z": 0.05,
-        "ps_z": -0.78,
-        "pb_z": -0.96,
-        "composite_z": -0.78,
-        "weeks": 192
-      },
-      "ladder": {
-        "rungs": [
-          {
-            "price": 39.85,
-            "pct_vs_ma": 0.0,
-            "weight": 25
-          },
-          {
-            "price": 37.41,
-            "pct_vs_ma": -6.1,
-            "weight": 35
-          },
-          {
-            "price": 33.39,
-            "pct_vs_ma": -16.2,
-            "weight": 40
-          }
-        ],
-        "basis": "p50/p10"
-      }
-    },
-    "CDW": {
-      "f_score": 5,
-      "f_max": 9,
-      "checks": {
-        "roa": true,
-        "cfo": true,
-        "d_roa": false,
-        "accruals": true,
-        "d_lev": true,
-        "d_liq": false,
-        "shares": true,
-        "d_margin": false,
-        "d_turn": false
-      },
-      "valuation": {
-        "pe_z": 0.28,
-        "ps_z": 0.06,
-        "pb_z": -0.61,
-        "composite_z": 0.06,
-        "weeks": 192
-      },
-      "ladder": {
-        "rungs": [
-          {
-            "price": 174.33,
-            "pct_vs_ma": 0.0,
-            "weight": 25
-          },
-          {
-            "price": 145.48,
-            "pct_vs_ma": -16.6,
-            "weight": 35
-          },
-          {
-            "price": 119.41,
-            "pct_vs_ma": -31.5,
-            "weight": 40
-          }
-        ],
-        "basis": "p50/p10"
-      }
-    },
-    "MLM": {
-      "f_score": 8,
-      "f_max": 9,
-      "checks": {
-        "roa": true,
-        "cfo": true,
-        "d_roa": false,
-        "accruals": true,
-        "d_lev": true,
-        "d_liq": true,
-        "shares": true,
-        "d_margin": true,
-        "d_turn": true
-      },
-      "valuation": {
-        "pe_z": 0.42,
-        "ps_z": -0.09,
-        "pb_z": -1.05,
-        "composite_z": -0.09,
-        "weeks": 192
-      },
-      "ladder": {
-        "rungs": [
-          {
-            "price": 525.4,
-            "pct_vs_ma": 0.0,
-            "weight": 25
-          },
-          {
-            "price": 504.38,
-            "pct_vs_ma": -4.0,
-            "weight": 35
-          },
-          {
-            "price": 483.37,
-            "pct_vs_ma": -8.0,
-            "weight": 40
-          }
-        ],
-        "basis": "p50/p10"
-      }
-    },
-    "APO": {
+    "ZBRA": {
       "f_score": 4,
-      "f_max": 9,
-      "checks": {
-        "roa": true,
-        "cfo": true,
-        "d_roa": false,
-        "accruals": true,
-        "d_lev": false,
-        "d_liq": false,
-        "shares": false,
-        "d_margin": false,
-        "d_turn": true
-      },
-      "valuation": {
-        "pe_z": 1.11,
-        "ps_z": -0.81,
-        "pb_z": -1.26,
-        "composite_z": -0.81,
-        "weeks": 192
-      },
-      "ladder": {
-        "rungs": [
-          {
-            "price": 113.8,
-            "pct_vs_ma": 0.0,
-            "weight": 25
-          },
-          {
-            "price": 102.42,
-            "pct_vs_ma": -10.0,
-            "weight": 35
-          },
-          {
-            "price": 91.04,
-            "pct_vs_ma": -20.0,
-            "weight": 40
-          }
-        ],
-        "basis": "fallback"
-      }
-    },
-    "EIX": {
-      "f_score": 7,
-      "f_max": 9,
-      "checks": {
-        "roa": true,
-        "cfo": true,
-        "d_roa": true,
-        "accruals": true,
-        "d_lev": true,
-        "d_liq": false,
-        "shares": true,
-        "d_margin": true,
-        "d_turn": false
-      },
-      "valuation": {
-        "pe_z": -1.52,
-        "ps_z": -0.29,
-        "pb_z": -0.29,
-        "composite_z": -0.29,
-        "weeks": 192
-      },
-      "ladder": {
-        "rungs": [
-          {
-            "price": 60.68,
-            "pct_vs_ma": 0.0,
-            "weight": 25
-          },
-          {
-            "price": 56.84,
-            "pct_vs_ma": -6.3,
-            "weight": 35
-          },
-          {
-            "price": 51.98,
-            "pct_vs_ma": -14.3,
-            "weight": 40
-          }
-        ],
-        "basis": "p50/p10"
-      }
-    },
-    "DHR": {
-      "f_score": 5,
-      "f_max": 9,
-      "checks": {
-        "roa": true,
-        "cfo": true,
-        "d_roa": false,
-        "accruals": true,
-        "d_lev": false,
-        "d_liq": true,
-        "shares": true,
-        "d_margin": false,
-        "d_turn": false
-      },
-      "valuation": {
-        "pe_z": 1.65,
-        "ps_z": 0.09,
-        "pb_z": -0.16,
-        "composite_z": 0.09,
-        "weeks": 192
-      },
-      "ladder": {
-        "rungs": [
-          {
-            "price": 218.17,
-            "pct_vs_ma": 0.0,
-            "weight": 25
-          },
-          {
-            "price": 193.8,
-            "pct_vs_ma": -11.2,
-            "weight": 35
-          },
-          {
-            "price": 174.86,
-            "pct_vs_ma": -19.9,
-            "weight": 40
-          }
-        ],
-        "basis": "p50/p10"
-      }
-    },
-    "ADM": {
-      "f_score": 5,
-      "f_max": 9,
-      "checks": {
-        "roa": true,
-        "cfo": true,
-        "d_roa": false,
-        "accruals": true,
-        "d_lev": true,
-        "d_liq": false,
-        "shares": true,
-        "d_margin": false,
-        "d_turn": false
-      },
-      "valuation": {
-        "pe_z": 1.49,
-        "ps_z": 0.74,
-        "pb_z": 0.27,
-        "composite_z": 0.74,
-        "weeks": 192
-      },
-      "ladder": {
-        "rungs": [
-          {
-            "price": 61.72,
-            "pct_vs_ma": 0.0,
-            "weight": 25
-          },
-          {
-            "price": 53.67,
-            "pct_vs_ma": -13.0,
-            "weight": 35
-          },
-          {
-            "price": 44.7,
-            "pct_vs_ma": -27.6,
-            "weight": 40
-          }
-        ],
-        "basis": "p50/p10"
-      }
-    },
-    "TROW": {
-      "f_score": 5,
-      "f_max": 9,
-      "checks": {
-        "roa": true,
-        "cfo": true,
-        "d_roa": false,
-        "accruals": false,
-        "d_lev": true,
-        "d_liq": true,
-        "shares": true,
-        "d_margin": false,
-        "d_turn": false
-      },
-      "valuation": {
-        "pe_z": -0.56,
-        "ps_z": -0.31,
-        "pb_z": -0.6,
-        "composite_z": -0.56,
-        "weeks": 192
-      },
-      "ladder": {
-        "rungs": [
-          {
-            "price": 97.57,
-            "pct_vs_ma": 0.0,
-            "weight": 25
-          },
-          {
-            "price": 85.75,
-            "pct_vs_ma": -12.1,
-            "weight": 35
-          },
-          {
-            "price": 77.11,
-            "pct_vs_ma": -21.0,
-            "weight": 40
-          }
-        ],
-        "basis": "p50/p10"
-      }
-    },
-    "MDLZ": {
-      "f_score": 5,
-      "f_max": 9,
-      "checks": {
-        "roa": true,
-        "cfo": true,
-        "d_roa": false,
-        "accruals": true,
-        "d_lev": false,
-        "d_liq": false,
-        "shares": true,
-        "d_margin": false,
-        "d_turn": true
-      },
-      "valuation": {
-        "pe_z": 1.35,
-        "ps_z": -0.46,
-        "pb_z": 0.96,
-        "composite_z": 0.96,
-        "weeks": 192
-      },
-      "ladder": {
-        "rungs": [
-          {
-            "price": 62.13,
-            "pct_vs_ma": 0.0,
-            "weight": 25
-          },
-          {
-            "price": 59.42,
-            "pct_vs_ma": -4.4,
-            "weight": 35
-          },
-          {
-            "price": 54.99,
-            "pct_vs_ma": -11.5,
-            "weight": 40
-          }
-        ],
-        "basis": "p50/p10"
-      }
-    },
-    "DVN": {
-      "f_score": 6,
-      "f_max": 9,
-      "checks": {
-        "roa": true,
-        "cfo": true,
-        "d_roa": false,
-        "accruals": true,
-        "d_lev": true,
-        "d_liq": false,
-        "shares": true,
-        "d_margin": false,
-        "d_turn": true
-      },
-      "valuation": {
-        "pe_z": 1.35,
-        "ps_z": 0.18,
-        "pb_z": -0.64,
-        "composite_z": 0.18,
-        "weeks": 192
-      },
-      "ladder": {
-        "rungs": [
-          {
-            "price": 40.65,
-            "pct_vs_ma": 0.0,
-            "weight": 25
-          },
-          {
-            "price": 31.84,
-            "pct_vs_ma": -21.7,
-            "weight": 35
-          },
-          {
-            "price": 26.42,
-            "pct_vs_ma": -35.0,
-            "weight": 40
-          }
-        ],
-        "basis": "p50/p10"
-      }
-    },
-    "SRE": {
-      "f_score": 7,
-      "f_max": 9,
-      "checks": {
-        "roa": true,
-        "cfo": true,
-        "d_roa": false,
-        "accruals": true,
-        "d_lev": true,
-        "d_liq": true,
-        "shares": true,
-        "d_margin": true,
-        "d_turn": false
-      },
-      "valuation": {
-        "pe_z": 0.38,
-        "ps_z": -0.26,
-        "pb_z": -0.62,
-        "composite_z": -0.26,
-        "weeks": 192
-      },
-      "ladder": {
-        "rungs": [
-          {
-            "price": 76.25,
-            "pct_vs_ma": 0.0,
-            "weight": 25
-          },
-          {
-            "price": 68.63,
-            "pct_vs_ma": -10.0,
-            "weight": 35
-          },
-          {
-            "price": 61.0,
-            "pct_vs_ma": -20.0,
-            "weight": 40
-          }
-        ],
-        "basis": "fallback"
-      }
-    },
-    "HD": {
-      "f_score": 5,
-      "f_max": 9,
-      "checks": {
-        "roa": true,
-        "cfo": true,
-        "d_roa": false,
-        "accruals": true,
-        "d_lev": true,
-        "d_liq": false,
-        "shares": true,
-        "d_margin": false,
-        "d_turn": false
-      },
-      "valuation": {
-        "pe_z": 1.05,
-        "ps_z": 0.12,
-        "pb_z": -1.12,
-        "composite_z": 0.12,
-        "weeks": 188
-      },
-      "ladder": {
-        "rungs": [
-          {
-            "price": 332.06,
-            "pct_vs_ma": 0.0,
-            "weight": 25
-          },
-          {
-            "price": 318.66,
-            "pct_vs_ma": -4.0,
-            "weight": 35
-          },
-          {
-            "price": 293.39,
-            "pct_vs_ma": -11.6,
-            "weight": 40
-          }
-        ],
-        "basis": "p50/p10"
-      }
-    },
-    "PPG": {
-      "f_score": 6,
-      "f_max": 9,
-      "checks": {
-        "roa": true,
-        "cfo": true,
-        "d_roa": true,
-        "accruals": true,
-        "d_lev": false,
-        "d_liq": true,
-        "shares": true,
-        "d_margin": false,
-        "d_turn": false
-      },
-      "valuation": {
-        "pe_z": -1.03,
-        "ps_z": 0.35,
-        "pb_z": -0.41,
-        "composite_z": -0.41,
-        "weeks": 192
-      },
-      "ladder": {
-        "rungs": [
-          {
-            "price": 116.49,
-            "pct_vs_ma": 0.0,
-            "weight": 25
-          },
-          {
-            "price": 106.86,
-            "pct_vs_ma": -8.3,
-            "weight": 35
-          },
-          {
-            "price": 97.85,
-            "pct_vs_ma": -16.0,
-            "weight": 40
-          }
-        ],
-        "basis": "p50/p10"
-      }
-    },
-    "NWS": {
-      "f_score": 5,
-      "f_max": 8,
+      "f_max": 7,
       "checks": {
         "roa": true,
         "cfo": true,
@@ -3171,366 +3129,30 @@
         "d_liq": false,
         "shares": true,
         "d_margin": null,
-        "d_turn": true
+        "d_turn": null
       },
       "valuation": {
-        "pe_z": -0.86,
-        "ps_z": -1.09,
-        "pb_z": -0.49,
-        "composite_z": -0.86,
-        "weeks": 166
+        "pe_z": -0.1,
+        "ps_z": null,
+        "pb_z": -0.5,
+        "composite_z": -0.3,
+        "weeks": 193
       },
       "ladder": {
         "rungs": [
           {
-            "price": 27.31,
+            "price": 294.46,
             "pct_vs_ma": 0.0,
             "weight": 25
           },
           {
-            "price": 26.1,
-            "pct_vs_ma": -4.4,
+            "price": 244.76,
+            "pct_vs_ma": -16.9,
             "weight": 35
           },
           {
-            "price": 25.01,
-            "pct_vs_ma": -8.4,
-            "weight": 40
-          }
-        ],
-        "basis": "p50/p10"
-      }
-    },
-    "DHI": {
-      "f_score": 4,
-      "f_max": 9,
-      "checks": {
-        "roa": true,
-        "cfo": true,
-        "d_roa": false,
-        "accruals": true,
-        "d_lev": false,
-        "d_liq": false,
-        "shares": true,
-        "d_margin": false,
-        "d_turn": false
-      },
-      "valuation": {
-        "pe_z": 0.97,
-        "ps_z": -0.21,
-        "pb_z": -0.44,
-        "composite_z": -0.21,
-        "weeks": 153
-      },
-      "ladder": {
-        "rungs": [
-          {
-            "price": 138.78,
-            "pct_vs_ma": 0.0,
-            "weight": 25
-          },
-          {
-            "price": 124.9,
-            "pct_vs_ma": -10.0,
-            "weight": 35
-          },
-          {
-            "price": 111.03,
-            "pct_vs_ma": -20.0,
-            "weight": 40
-          }
-        ],
-        "basis": "fallback"
-      }
-    },
-    "CNC": {
-      "f_score": 4,
-      "f_max": 9,
-      "checks": {
-        "roa": false,
-        "cfo": true,
-        "d_roa": false,
-        "accruals": true,
-        "d_lev": false,
-        "d_liq": false,
-        "shares": true,
-        "d_margin": false,
-        "d_turn": true
-      },
-      "valuation": {
-        "pe_z": -1.07,
-        "ps_z": -0.55,
-        "pb_z": 0.79,
-        "composite_z": -0.55,
-        "weeks": 192
-      },
-      "ladder": {
-        "rungs": [
-          {
-            "price": 60.45,
-            "pct_vs_ma": 0.0,
-            "weight": 25
-          },
-          {
-            "price": 49.79,
-            "pct_vs_ma": -17.6,
-            "weight": 35
-          },
-          {
-            "price": 39.3,
-            "pct_vs_ma": -35.0,
-            "weight": 40
-          }
-        ],
-        "basis": "p50/p10"
-      }
-    },
-    "ARES": {
-      "f_score": 5,
-      "f_max": 9,
-      "checks": {
-        "roa": true,
-        "cfo": true,
-        "d_roa": false,
-        "accruals": true,
-        "d_lev": true,
-        "d_liq": false,
-        "shares": false,
-        "d_margin": false,
-        "d_turn": true
-      },
-      "valuation": {
-        "pe_z": -0.6,
-        "ps_z": -0.78,
-        "pb_z": -0.99,
-        "composite_z": -0.78,
-        "weeks": 192
-      },
-      "ladder": {
-        "rungs": [
-          {
-            "price": 127.55,
-            "pct_vs_ma": 0.0,
-            "weight": 25
-          },
-          {
-            "price": 119.86,
-            "pct_vs_ma": -6.0,
-            "weight": 35
-          },
-          {
-            "price": 109.64,
-            "pct_vs_ma": -14.0,
-            "weight": 40
-          }
-        ],
-        "basis": "p50/p10"
-      }
-    },
-    "AMCR": {
-      "f_score": 8,
-      "f_max": 9,
-      "checks": {
-        "roa": true,
-        "cfo": true,
-        "d_roa": true,
-        "accruals": true,
-        "d_lev": false,
-        "d_liq": true,
-        "shares": true,
-        "d_margin": true,
-        "d_turn": true
-      },
-      "valuation": {
-        "pe_z": 3.49,
-        "ps_z": 4.02,
-        "pb_z": 3.7,
-        "composite_z": 3.7,
-        "weeks": 166
-      },
-      "ladder": {
-        "rungs": [
-          {
-            "price": 42.01,
-            "pct_vs_ma": 0.0,
-            "weight": 25
-          },
-          {
-            "price": 39.22,
-            "pct_vs_ma": -6.6,
-            "weight": 35
-          },
-          {
-            "price": 36.32,
-            "pct_vs_ma": -13.6,
-            "weight": 40
-          }
-        ],
-        "basis": "p50/p10"
-      }
-    },
-    "PEG": {
-      "f_score": 8,
-      "f_max": 9,
-      "checks": {
-        "roa": true,
-        "cfo": true,
-        "d_roa": true,
-        "accruals": true,
-        "d_lev": false,
-        "d_liq": true,
-        "shares": true,
-        "d_margin": true,
-        "d_turn": true
-      },
-      "valuation": {
-        "pe_z": -0.55,
-        "ps_z": -0.41,
-        "pb_z": -0.45,
-        "composite_z": -0.45,
-        "weeks": 192
-      },
-      "ladder": {
-        "rungs": [
-          {
-            "price": 70.58,
-            "pct_vs_ma": 0.0,
-            "weight": 25
-          },
-          {
-            "price": 63.53,
-            "pct_vs_ma": -10.0,
-            "weight": 35
-          },
-          {
-            "price": 56.47,
-            "pct_vs_ma": -20.0,
-            "weight": 40
-          }
-        ],
-        "basis": "fallback"
-      }
-    },
-    "LOW": {
-      "f_score": 6,
-      "f_max": 9,
-      "checks": {
-        "roa": true,
-        "cfo": true,
-        "d_roa": false,
-        "accruals": true,
-        "d_lev": true,
-        "d_liq": false,
-        "shares": true,
-        "d_margin": true,
-        "d_turn": false
-      },
-      "valuation": {
-        "pe_z": 1.04,
-        "ps_z": 0.56,
-        "pb_z": null,
-        "composite_z": 0.8,
-        "weeks": 188
-      },
-      "ladder": {
-        "rungs": [
-          {
-            "price": 221.57,
-            "pct_vs_ma": 0.0,
-            "weight": 25
-          },
-          {
-            "price": 208.38,
-            "pct_vs_ma": -6.0,
-            "weight": 35
-          },
-          {
-            "price": 189.65,
-            "pct_vs_ma": -14.4,
-            "weight": 40
-          }
-        ],
-        "basis": "p50/p10"
-      }
-    },
-    "QCOM": {
-      "f_score": 5,
-      "f_max": 9,
-      "checks": {
-        "roa": true,
-        "cfo": true,
-        "d_roa": true,
-        "accruals": false,
-        "d_lev": true,
-        "d_liq": false,
-        "shares": true,
-        "d_margin": false,
-        "d_turn": false
-      },
-      "valuation": {
-        "pe_z": 0.92,
-        "ps_z": -0.86,
-        "pb_z": 0.31,
-        "composite_z": 0.31,
-        "weeks": 153
-      },
-      "ladder": {
-        "rungs": [
-          {
-            "price": 149.39,
-            "pct_vs_ma": 0.0,
-            "weight": 25
-          },
-          {
-            "price": 140.42,
-            "pct_vs_ma": -6.0,
-            "weight": 35
-          },
-          {
-            "price": 133.72,
-            "pct_vs_ma": -10.5,
-            "weight": 40
-          }
-        ],
-        "basis": "p50/p10"
-      }
-    },
-    "JKHY": {
-      "f_score": 7,
-      "f_max": 9,
-      "checks": {
-        "roa": true,
-        "cfo": true,
-        "d_roa": true,
-        "accruals": true,
-        "d_lev": false,
-        "d_liq": false,
-        "shares": true,
-        "d_margin": true,
-        "d_turn": true
-      },
-      "valuation": {
-        "pe_z": -1.24,
-        "ps_z": -0.91,
-        "pb_z": -0.49,
-        "composite_z": -0.91,
-        "weeks": 166
-      },
-      "ladder": {
-        "rungs": [
-          {
-            "price": 160.66,
-            "pct_vs_ma": 0.0,
-            "weight": 25
-          },
-          {
-            "price": 150.0,
-            "pct_vs_ma": -6.6,
-            "weight": 35
-          },
-          {
-            "price": 139.91,
-            "pct_vs_ma": -12.9,
+            "price": 204.31,
+            "pct_vs_ma": -30.6,
             "weight": 40
           }
         ],
@@ -3538,8 +3160,8 @@
       }
     },
     "COF": {
-      "f_score": 5,
-      "f_max": 7,
+      "f_score": 4,
+      "f_max": 6,
       "checks": {
         "roa": true,
         "cfo": true,
@@ -3549,30 +3171,282 @@
         "d_liq": null,
         "shares": false,
         "d_margin": null,
-        "d_turn": true
+        "d_turn": null
       },
       "valuation": {
-        "pe_z": 1.68,
-        "ps_z": 0.74,
-        "pb_z": -0.3,
-        "composite_z": 0.74,
-        "weeks": 192
+        "pe_z": 1.55,
+        "ps_z": null,
+        "pb_z": -0.48,
+        "composite_z": 0.54,
+        "weeks": 193
       },
       "ladder": {
         "rungs": [
           {
-            "price": 161.51,
+            "price": 161.82,
             "pct_vs_ma": 0.0,
             "weight": 25
           },
           {
-            "price": 147.91,
-            "pct_vs_ma": -8.4,
+            "price": 148.45,
+            "pct_vs_ma": -8.3,
             "weight": 35
           },
           {
-            "price": 138.21,
-            "pct_vs_ma": -14.4,
+            "price": 138.39,
+            "pct_vs_ma": -14.5,
+            "weight": 40
+          }
+        ],
+        "basis": "p50/p10"
+      }
+    },
+    "LDOS": {
+      "f_score": 6,
+      "f_max": 7,
+      "checks": {
+        "roa": true,
+        "cfo": true,
+        "d_roa": true,
+        "accruals": true,
+        "d_lev": false,
+        "d_liq": true,
+        "shares": true,
+        "d_margin": null,
+        "d_turn": null
+      },
+      "valuation": {
+        "pe_z": -0.72,
+        "ps_z": null,
+        "pb_z": -0.48,
+        "composite_z": -0.6,
+        "weeks": 193
+      },
+      "ladder": {
+        "rungs": [
+          {
+            "price": 134.68,
+            "pct_vs_ma": 0.0,
+            "weight": 25
+          },
+          {
+            "price": 129.0,
+            "pct_vs_ma": -4.2,
+            "weight": 35
+          },
+          {
+            "price": 112.24,
+            "pct_vs_ma": -16.7,
+            "weight": 40
+          }
+        ],
+        "basis": "p50/p10"
+      }
+    },
+    "ETN": {
+      "f_score": 6,
+      "f_max": 7,
+      "checks": {
+        "roa": true,
+        "cfo": true,
+        "d_roa": true,
+        "accruals": true,
+        "d_lev": true,
+        "d_liq": false,
+        "shares": true,
+        "d_margin": null,
+        "d_turn": null
+      },
+      "valuation": {
+        "pe_z": -1.33,
+        "ps_z": null,
+        "pb_z": -0.15,
+        "composite_z": -0.74,
+        "weeks": 193
+      },
+      "ladder": {
+        "rungs": [
+          {
+            "price": 304.74,
+            "pct_vs_ma": 0.0,
+            "weight": 25
+          },
+          {
+            "price": 274.27,
+            "pct_vs_ma": -10.0,
+            "weight": 35
+          },
+          {
+            "price": 243.79,
+            "pct_vs_ma": -20.0,
+            "weight": 40
+          }
+        ],
+        "basis": "fallback"
+      }
+    },
+    "BXP": {
+      "f_score": 5,
+      "f_max": 7,
+      "checks": {
+        "roa": true,
+        "cfo": true,
+        "d_roa": true,
+        "accruals": true,
+        "d_lev": false,
+        "d_liq": false,
+        "shares": true,
+        "d_margin": null,
+        "d_turn": null
+      },
+      "valuation": {
+        "pe_z": -0.6,
+        "ps_z": null,
+        "pb_z": 0.85,
+        "composite_z": 0.12,
+        "weeks": 193
+      },
+      "ladder": {
+        "rungs": [
+          {
+            "price": 59.94,
+            "pct_vs_ma": 0.0,
+            "weight": 25
+          },
+          {
+            "price": 49.53,
+            "pct_vs_ma": -17.4,
+            "weight": 35
+          },
+          {
+            "price": 38.96,
+            "pct_vs_ma": -35.0,
+            "weight": 40
+          }
+        ],
+        "basis": "p50/p10"
+      }
+    },
+    "IFF": {
+      "f_score": 4,
+      "f_max": 7,
+      "checks": {
+        "roa": false,
+        "cfo": true,
+        "d_roa": false,
+        "accruals": true,
+        "d_lev": true,
+        "d_liq": false,
+        "shares": true,
+        "d_margin": null,
+        "d_turn": null
+      },
+      "valuation": {
+        "pe_z": 0.5,
+        "ps_z": null,
+        "pb_z": 0.71,
+        "composite_z": 0.6,
+        "weeks": 193
+      },
+      "ladder": {
+        "rungs": [
+          {
+            "price": 77.39,
+            "pct_vs_ma": 0.0,
+            "weight": 25
+          },
+          {
+            "price": 63.36,
+            "pct_vs_ma": -18.1,
+            "weight": 35
+          },
+          {
+            "price": 53.29,
+            "pct_vs_ma": -31.1,
+            "weight": 40
+          }
+        ],
+        "basis": "p50/p10"
+      }
+    },
+    "CRH": {
+      "f_score": 5,
+      "f_max": 7,
+      "checks": {
+        "roa": true,
+        "cfo": true,
+        "d_roa": false,
+        "accruals": true,
+        "d_lev": false,
+        "d_liq": true,
+        "shares": true,
+        "d_margin": null,
+        "d_turn": null
+      },
+      "valuation": {
+        "pe_z": -0.23,
+        "ps_z": null,
+        "pb_z": -0.35,
+        "composite_z": -0.29,
+        "weeks": 193
+      },
+      "ladder": {
+        "rungs": [
+          {
+            "price": 85.42,
+            "pct_vs_ma": 0.0,
+            "weight": 25
+          },
+          {
+            "price": 82.0,
+            "pct_vs_ma": -4.0,
+            "weight": 35
+          },
+          {
+            "price": 75.25,
+            "pct_vs_ma": -11.9,
+            "weight": 40
+          }
+        ],
+        "basis": "p50/p10"
+      }
+    },
+    "AIG": {
+      "f_score": 5,
+      "f_max": 6,
+      "checks": {
+        "roa": true,
+        "cfo": true,
+        "d_roa": true,
+        "accruals": true,
+        "d_lev": false,
+        "d_liq": null,
+        "shares": true,
+        "d_margin": null,
+        "d_turn": null
+      },
+      "valuation": {
+        "pe_z": 0.62,
+        "ps_z": null,
+        "pb_z": -1.14,
+        "composite_z": -0.26,
+        "weeks": 193
+      },
+      "ladder": {
+        "rungs": [
+          {
+            "price": 70.22,
+            "pct_vs_ma": 0.0,
+            "weight": 25
+          },
+          {
+            "price": 58.13,
+            "pct_vs_ma": -17.2,
+            "weight": 35
+          },
+          {
+            "price": 47.02,
+            "pct_vs_ma": -33.0,
             "weight": 40
           }
         ],
@@ -3580,8 +3454,8 @@
       }
     },
     "IR": {
-      "f_score": 6,
-      "f_max": 9,
+      "f_score": 5,
+      "f_max": 7,
       "checks": {
         "roa": true,
         "cfo": true,
@@ -3590,30 +3464,30 @@
         "d_lev": true,
         "d_liq": false,
         "shares": true,
-        "d_margin": false,
-        "d_turn": true
+        "d_margin": null,
+        "d_turn": null
       },
       "valuation": {
-        "pe_z": 1.92,
-        "ps_z": -0.4,
-        "pb_z": 0.19,
-        "composite_z": 0.19,
-        "weeks": 192
+        "pe_z": 1.62,
+        "ps_z": null,
+        "pb_z": -0.05,
+        "composite_z": 0.79,
+        "weeks": 193
       },
       "ladder": {
         "rungs": [
           {
-            "price": 80.03,
+            "price": 80.17,
             "pct_vs_ma": 0.0,
             "weight": 25
           },
           {
-            "price": 76.82,
+            "price": 76.96,
             "pct_vs_ma": -4.0,
             "weight": 35
           },
           {
-            "price": 73.62,
+            "price": 73.76,
             "pct_vs_ma": -8.0,
             "weight": 40
           }
@@ -3621,9 +3495,639 @@
         "basis": "p50/p10"
       }
     },
-    "SLB": {
+    "MLM": {
+      "f_score": 6,
+      "f_max": 7,
+      "checks": {
+        "roa": true,
+        "cfo": true,
+        "d_roa": false,
+        "accruals": true,
+        "d_lev": true,
+        "d_liq": true,
+        "shares": true,
+        "d_margin": null,
+        "d_turn": null
+      },
+      "valuation": {
+        "pe_z": 0.46,
+        "ps_z": null,
+        "pb_z": -0.99,
+        "composite_z": -0.27,
+        "weeks": 193
+      },
+      "ladder": {
+        "rungs": [
+          {
+            "price": 526.49,
+            "pct_vs_ma": 0.0,
+            "weight": 25
+          },
+          {
+            "price": 505.43,
+            "pct_vs_ma": -4.0,
+            "weight": 35
+          },
+          {
+            "price": 484.37,
+            "pct_vs_ma": -8.0,
+            "weight": 40
+          }
+        ],
+        "basis": "p50/p10"
+      }
+    },
+    "AMP": {
       "f_score": 4,
-      "f_max": 9,
+      "f_max": 6,
+      "checks": {
+        "roa": true,
+        "cfo": true,
+        "d_roa": false,
+        "accruals": true,
+        "d_lev": false,
+        "d_liq": null,
+        "shares": true,
+        "d_margin": null,
+        "d_turn": null
+      },
+      "valuation": {
+        "pe_z": -0.68,
+        "ps_z": null,
+        "pb_z": -1.76,
+        "composite_z": -1.22,
+        "weeks": 193
+      },
+      "ladder": {
+        "rungs": [
+          {
+            "price": 435.95,
+            "pct_vs_ma": 0.0,
+            "weight": 25
+          },
+          {
+            "price": 392.36,
+            "pct_vs_ma": -10.0,
+            "weight": 35
+          },
+          {
+            "price": 348.76,
+            "pct_vs_ma": -20.0,
+            "weight": 40
+          }
+        ],
+        "basis": "fallback"
+      }
+    },
+    "NWS": {
+      "f_score": 4,
+      "f_max": 7,
+      "checks": {
+        "roa": true,
+        "cfo": true,
+        "d_roa": false,
+        "accruals": true,
+        "d_lev": false,
+        "d_liq": false,
+        "shares": true,
+        "d_margin": null,
+        "d_turn": null
+      },
+      "valuation": {
+        "pe_z": -0.86,
+        "ps_z": null,
+        "pb_z": -0.52,
+        "composite_z": -0.69,
+        "weeks": 167
+      },
+      "ladder": {
+        "rungs": [
+          {
+            "price": 27.37,
+            "pct_vs_ma": 0.0,
+            "weight": 25
+          },
+          {
+            "price": 26.15,
+            "pct_vs_ma": -4.4,
+            "weight": 35
+          },
+          {
+            "price": 25.06,
+            "pct_vs_ma": -8.4,
+            "weight": 40
+          }
+        ],
+        "basis": "p50/p10"
+      }
+    },
+    "MSFT": {
+      "f_score": 6,
+      "f_max": 7,
+      "checks": {
+        "roa": true,
+        "cfo": true,
+        "d_roa": true,
+        "accruals": true,
+        "d_lev": true,
+        "d_liq": false,
+        "shares": true,
+        "d_margin": null,
+        "d_turn": null
+      },
+      "valuation": {
+        "pe_z": -2.21,
+        "ps_z": null,
+        "pb_z": -1.87,
+        "composite_z": -2.04,
+        "weeks": 167
+      },
+      "ladder": {
+        "rungs": [
+          {
+            "price": 409.9,
+            "pct_vs_ma": 0.0,
+            "weight": 25
+          },
+          {
+            "price": 368.91,
+            "pct_vs_ma": -10.0,
+            "weight": 35
+          },
+          {
+            "price": 327.92,
+            "pct_vs_ma": -20.0,
+            "weight": 40
+          }
+        ],
+        "basis": "fallback"
+      }
+    },
+    "F": {
+      "f_score": 2,
+      "f_max": 7,
+      "checks": {
+        "roa": false,
+        "cfo": true,
+        "d_roa": false,
+        "accruals": true,
+        "d_lev": false,
+        "d_liq": false,
+        "shares": false,
+        "d_margin": null,
+        "d_turn": null
+      },
+      "valuation": {
+        "pe_z": -0.64,
+        "ps_z": null,
+        "pb_z": 1.12,
+        "composite_z": 0.24,
+        "weeks": 193
+      },
+      "ladder": {
+        "rungs": [
+          {
+            "price": 10.83,
+            "pct_vs_ma": 0.0,
+            "weight": 25
+          },
+          {
+            "price": 9.81,
+            "pct_vs_ma": -9.5,
+            "weight": 35
+          },
+          {
+            "price": 9.13,
+            "pct_vs_ma": -15.8,
+            "weight": 40
+          }
+        ],
+        "basis": "p50/p10"
+      }
+    },
+    "SYY": {
+      "f_score": 6,
+      "f_max": 7,
+      "checks": {
+        "roa": true,
+        "cfo": true,
+        "d_roa": false,
+        "accruals": true,
+        "d_lev": true,
+        "d_liq": true,
+        "shares": true,
+        "d_margin": null,
+        "d_turn": null
+      },
+      "valuation": {
+        "pe_z": 1.07,
+        "ps_z": null,
+        "pb_z": -2.35,
+        "composite_z": -0.64,
+        "weeks": 167
+      },
+      "ladder": {
+        "rungs": [
+          {
+            "price": 72.5,
+            "pct_vs_ma": 0.0,
+            "weight": 25
+          },
+          {
+            "price": 69.6,
+            "pct_vs_ma": -4.0,
+            "weight": 35
+          },
+          {
+            "price": 66.7,
+            "pct_vs_ma": -8.0,
+            "weight": 40
+          }
+        ],
+        "basis": "p50/p10"
+      }
+    },
+    "HPQ": {
+      "f_score": 5,
+      "f_max": 7,
+      "checks": {
+        "roa": true,
+        "cfo": true,
+        "d_roa": false,
+        "accruals": true,
+        "d_lev": false,
+        "d_liq": true,
+        "shares": true,
+        "d_margin": null,
+        "d_turn": null
+      },
+      "valuation": {
+        "pe_z": 1.39,
+        "ps_z": null,
+        "pb_z": null,
+        "composite_z": 1.39,
+        "weeks": 202
+      },
+      "ladder": {
+        "rungs": [
+          {
+            "price": 26.33,
+            "pct_vs_ma": 0.0,
+            "weight": 25
+          },
+          {
+            "price": 22.92,
+            "pct_vs_ma": -13.0,
+            "weight": 35
+          },
+          {
+            "price": 18.5,
+            "pct_vs_ma": -29.7,
+            "weight": 40
+          }
+        ],
+        "basis": "p50/p10"
+      }
+    },
+    "FANG": {
+      "f_score": 4,
+      "f_max": 7,
+      "checks": {
+        "roa": true,
+        "cfo": true,
+        "d_roa": false,
+        "accruals": true,
+        "d_lev": false,
+        "d_liq": false,
+        "shares": true,
+        "d_margin": null,
+        "d_turn": null
+      },
+      "valuation": {
+        "pe_z": 1.62,
+        "ps_z": null,
+        "pb_z": -0.67,
+        "composite_z": 0.48,
+        "weeks": 193
+      },
+      "ladder": {
+        "rungs": [
+          {
+            "price": 157.29,
+            "pct_vs_ma": 0.0,
+            "weight": 25
+          },
+          {
+            "price": 141.83,
+            "pct_vs_ma": -9.8,
+            "weight": 35
+          },
+          {
+            "price": 102.24,
+            "pct_vs_ma": -35.0,
+            "weight": 40
+          }
+        ],
+        "basis": "p50/p10"
+      }
+    },
+    "XYZ": {
+      "f_score": 5,
+      "f_max": 7,
+      "checks": {
+        "roa": true,
+        "cfo": true,
+        "d_roa": false,
+        "accruals": true,
+        "d_lev": true,
+        "d_liq": false,
+        "shares": true,
+        "d_margin": null,
+        "d_turn": null
+      },
+      "valuation": {
+        "pe_z": -0.74,
+        "ps_z": null,
+        "pb_z": -0.35,
+        "composite_z": -0.54,
+        "weeks": 193
+      },
+      "ladder": {
+        "rungs": [
+          {
+            "price": 68.99,
+            "pct_vs_ma": 0.0,
+            "weight": 25
+          },
+          {
+            "price": 47.6,
+            "pct_vs_ma": -31.0,
+            "weight": 35
+          },
+          {
+            "price": 44.84,
+            "pct_vs_ma": -35.0,
+            "weight": 40
+          }
+        ],
+        "basis": "p50/p10"
+      }
+    },
+    "PLD": {
+      "f_score": 4,
+      "f_max": 7,
+      "checks": {
+        "roa": true,
+        "cfo": true,
+        "d_roa": false,
+        "accruals": true,
+        "d_lev": false,
+        "d_liq": false,
+        "shares": true,
+        "d_margin": null,
+        "d_turn": null
+      },
+      "valuation": {
+        "pe_z": 0.74,
+        "ps_z": null,
+        "pb_z": 0.74,
+        "composite_z": 0.74,
+        "weeks": 193
+      },
+      "ladder": {
+        "rungs": [
+          {
+            "price": 115.72,
+            "pct_vs_ma": 0.0,
+            "weight": 25
+          },
+          {
+            "price": 108.69,
+            "pct_vs_ma": -6.1,
+            "weight": 35
+          },
+          {
+            "price": 101.96,
+            "pct_vs_ma": -11.9,
+            "weight": 40
+          }
+        ],
+        "basis": "p50/p10"
+      }
+    },
+    "SPGI": {
+      "f_score": 5,
+      "f_max": 7,
+      "checks": {
+        "roa": true,
+        "cfo": true,
+        "d_roa": true,
+        "accruals": true,
+        "d_lev": false,
+        "d_liq": false,
+        "shares": true,
+        "d_margin": null,
+        "d_turn": null
+      },
+      "valuation": {
+        "pe_z": -0.96,
+        "ps_z": null,
+        "pb_z": 0.92,
+        "composite_z": -0.02,
+        "weeks": 193
+      },
+      "ladder": {
+        "rungs": [
+          {
+            "price": 422.63,
+            "pct_vs_ma": 0.0,
+            "weight": 25
+          },
+          {
+            "price": 405.73,
+            "pct_vs_ma": -4.0,
+            "weight": 35
+          },
+          {
+            "price": 388.82,
+            "pct_vs_ma": -8.0,
+            "weight": 40
+          }
+        ],
+        "basis": "p50/p10"
+      }
+    },
+    "KDP": {
+      "f_score": 6,
+      "f_max": 7,
+      "checks": {
+        "roa": true,
+        "cfo": true,
+        "d_roa": true,
+        "accruals": false,
+        "d_lev": true,
+        "d_liq": true,
+        "shares": true,
+        "d_margin": null,
+        "d_turn": null
+      },
+      "valuation": {
+        "pe_z": -0.69,
+        "ps_z": null,
+        "pb_z": 0.73,
+        "composite_z": 0.02,
+        "weeks": 193
+      },
+      "ladder": {
+        "rungs": [
+          {
+            "price": 30.27,
+            "pct_vs_ma": 0.0,
+            "weight": 25
+          },
+          {
+            "price": 28.5,
+            "pct_vs_ma": -5.8,
+            "weight": 35
+          },
+          {
+            "price": 25.6,
+            "pct_vs_ma": -15.4,
+            "weight": 40
+          }
+        ],
+        "basis": "p50/p10"
+      }
+    },
+    "PRU": {
+      "f_score": 6,
+      "f_max": 6,
+      "checks": {
+        "roa": true,
+        "cfo": true,
+        "d_roa": true,
+        "accruals": true,
+        "d_lev": true,
+        "d_liq": null,
+        "shares": true,
+        "d_margin": null,
+        "d_turn": null
+      },
+      "valuation": {
+        "pe_z": -1.49,
+        "ps_z": null,
+        "pb_z": -0.35,
+        "composite_z": -0.92,
+        "weeks": 193
+      },
+      "ladder": {
+        "rungs": [
+          {
+            "price": 97.27,
+            "pct_vs_ma": 0.0,
+            "weight": 25
+          },
+          {
+            "price": 91.6,
+            "pct_vs_ma": -5.8,
+            "weight": 35
+          },
+          {
+            "price": 76.99,
+            "pct_vs_ma": -20.9,
+            "weight": 40
+          }
+        ],
+        "basis": "p50/p10"
+      }
+    },
+    "EQT": {
+      "f_score": 6,
+      "f_max": 7,
+      "checks": {
+        "roa": true,
+        "cfo": true,
+        "d_roa": true,
+        "accruals": true,
+        "d_lev": true,
+        "d_liq": true,
+        "shares": false,
+        "d_margin": null,
+        "d_turn": null
+      },
+      "valuation": {
+        "pe_z": -0.53,
+        "ps_z": null,
+        "pb_z": -0.15,
+        "composite_z": -0.34,
+        "weeks": 193
+      },
+      "ladder": {
+        "rungs": [
+          {
+            "price": 45.13,
+            "pct_vs_ma": 0.0,
+            "weight": 25
+          },
+          {
+            "price": 38.15,
+            "pct_vs_ma": -15.5,
+            "weight": 35
+          },
+          {
+            "price": 29.99,
+            "pct_vs_ma": -33.6,
+            "weight": 40
+          }
+        ],
+        "basis": "p50/p10"
+      }
+    },
+    "PPL": {
+      "f_score": 5,
+      "f_max": 7,
+      "checks": {
+        "roa": true,
+        "cfo": true,
+        "d_roa": true,
+        "accruals": true,
+        "d_lev": false,
+        "d_liq": true,
+        "shares": false,
+        "d_margin": null,
+        "d_turn": null
+      },
+      "valuation": {
+        "pe_z": -1.49,
+        "ps_z": null,
+        "pb_z": 0.31,
+        "composite_z": -0.59,
+        "weeks": 193
+      },
+      "ladder": {
+        "rungs": [
+          {
+            "price": 30.02,
+            "pct_vs_ma": 0.0,
+            "weight": 25
+          },
+          {
+            "price": 28.82,
+            "pct_vs_ma": -4.0,
+            "weight": 35
+          },
+          {
+            "price": 27.62,
+            "pct_vs_ma": -8.0,
+            "weight": 40
+          }
+        ],
+        "basis": "p50/p10"
+      }
+    },
+    "AJG": {
+      "f_score": 4,
+      "f_max": 7,
       "checks": {
         "roa": true,
         "cfo": true,
@@ -3632,31 +4136,241 @@
         "d_lev": true,
         "d_liq": false,
         "shares": false,
-        "d_margin": false,
-        "d_turn": false
+        "d_margin": null,
+        "d_turn": null
       },
       "valuation": {
-        "pe_z": 1.06,
-        "ps_z": 0.21,
-        "pb_z": -0.47,
-        "composite_z": 0.21,
-        "weeks": 192
+        "pe_z": -0.13,
+        "ps_z": null,
+        "pb_z": -1.04,
+        "composite_z": -0.58,
+        "weeks": 193
       },
       "ladder": {
         "rungs": [
           {
-            "price": 44.11,
+            "price": 252.93,
             "pct_vs_ma": 0.0,
             "weight": 25
           },
           {
-            "price": 36.21,
-            "pct_vs_ma": -17.9,
+            "price": 224.33,
+            "pct_vs_ma": -11.3,
             "weight": 35
           },
           {
-            "price": 28.67,
-            "pct_vs_ma": -35.0,
+            "price": 209.39,
+            "pct_vs_ma": -17.2,
+            "weight": 40
+          }
+        ],
+        "basis": "p50/p10"
+      }
+    },
+    "APD": {
+      "f_score": 6,
+      "f_max": 7,
+      "checks": {
+        "roa": true,
+        "cfo": true,
+        "d_roa": true,
+        "accruals": true,
+        "d_lev": true,
+        "d_liq": false,
+        "shares": true,
+        "d_margin": null,
+        "d_turn": null
+      },
+      "valuation": {
+        "pe_z": -1.25,
+        "ps_z": null,
+        "pb_z": 0.96,
+        "composite_z": -0.15,
+        "weeks": 154
+      },
+      "ladder": {
+        "rungs": [
+          {
+            "price": 269.3,
+            "pct_vs_ma": 0.0,
+            "weight": 25
+          },
+          {
+            "price": 258.52,
+            "pct_vs_ma": -4.0,
+            "weight": 35
+          },
+          {
+            "price": 239.01,
+            "pct_vs_ma": -11.2,
+            "weight": 40
+          }
+        ],
+        "basis": "p50/p10"
+      }
+    },
+    "RMD": {
+      "f_score": 5,
+      "f_max": 7,
+      "checks": {
+        "roa": true,
+        "cfo": true,
+        "d_roa": false,
+        "accruals": true,
+        "d_lev": true,
+        "d_liq": false,
+        "shares": true,
+        "d_margin": null,
+        "d_turn": null
+      },
+      "valuation": {
+        "pe_z": -1.19,
+        "ps_z": null,
+        "pb_z": -1.19,
+        "composite_z": -1.19,
+        "weeks": 167
+      },
+      "ladder": {
+        "rungs": [
+          {
+            "price": 216.76,
+            "pct_vs_ma": 0.0,
+            "weight": 25
+          },
+          {
+            "price": 193.65,
+            "pct_vs_ma": -10.7,
+            "weight": 35
+          },
+          {
+            "price": 153.87,
+            "pct_vs_ma": -29.0,
+            "weight": 40
+          }
+        ],
+        "basis": "p50/p10"
+      }
+    },
+    "VMRK": {
+      "f_score": 4,
+      "f_max": 7,
+      "checks": {
+        "roa": true,
+        "cfo": true,
+        "d_roa": false,
+        "accruals": true,
+        "d_lev": false,
+        "d_liq": false,
+        "shares": true,
+        "d_margin": null,
+        "d_turn": null
+      },
+      "valuation": {
+        "pe_z": 0.45,
+        "ps_z": null,
+        "pb_z": 1.12,
+        "composite_z": 0.79,
+        "weeks": 193
+      },
+      "ladder": {
+        "rungs": [
+          {
+            "price": 60.38,
+            "pct_vs_ma": 0.0,
+            "weight": 25
+          },
+          {
+            "price": 56.74,
+            "pct_vs_ma": -6.0,
+            "weight": 35
+          },
+          {
+            "price": 51.73,
+            "pct_vs_ma": -14.3,
+            "weight": 40
+          }
+        ],
+        "basis": "p50/p10"
+      }
+    },
+    "TFC": {
+      "f_score": 5,
+      "f_max": 6,
+      "checks": {
+        "roa": true,
+        "cfo": true,
+        "d_roa": true,
+        "accruals": true,
+        "d_lev": false,
+        "d_liq": null,
+        "shares": true,
+        "d_margin": null,
+        "d_turn": null
+      },
+      "valuation": {
+        "pe_z": 0.18,
+        "ps_z": null,
+        "pb_z": 0.0,
+        "composite_z": 0.09,
+        "weeks": 193
+      },
+      "ladder": {
+        "rungs": [
+          {
+            "price": 38.42,
+            "pct_vs_ma": 0.0,
+            "weight": 25
+          },
+          {
+            "price": 33.97,
+            "pct_vs_ma": -11.6,
+            "weight": 35
+          },
+          {
+            "price": 25.44,
+            "pct_vs_ma": -33.8,
+            "weight": 40
+          }
+        ],
+        "basis": "p50/p10"
+      }
+    },
+    "ESS": {
+      "f_score": 5,
+      "f_max": 7,
+      "checks": {
+        "roa": true,
+        "cfo": true,
+        "d_roa": false,
+        "accruals": true,
+        "d_lev": false,
+        "d_liq": true,
+        "shares": true,
+        "d_margin": null,
+        "d_turn": null
+      },
+      "valuation": {
+        "pe_z": -0.64,
+        "ps_z": null,
+        "pb_z": 0.68,
+        "composite_z": 0.02,
+        "weeks": 193
+      },
+      "ladder": {
+        "rungs": [
+          {
+            "price": 244.3,
+            "pct_vs_ma": 0.0,
+            "weight": 25
+          },
+          {
+            "price": 217.7,
+            "pct_vs_ma": -10.9,
+            "weight": 35
+          },
+          {
+            "price": 195.83,
+            "pct_vs_ma": -19.8,
             "weight": 40
           }
         ],
